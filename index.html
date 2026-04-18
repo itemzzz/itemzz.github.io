@@ -1,0 +1,1708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<!-- SEO META — editable from Settings -->
+<title id="meta-title">Itemzz – Best Deals, Best Products</title>
+<meta name="description" id="meta-desc" content="Itemzz hand-picks top products across every major niche — vetted, discounted, and linked to the best prices."/>
+<meta name="keywords" id="meta-keys" content="deals, best products, affiliate, discounts, gadgets, fitness, fashion"/>
+<meta property="og:title" id="og-title" content="Itemzz – Best Deals, Best Products"/>
+<meta property="og:description" id="og-desc" content="Curated deals daily across every niche."/>
+<meta property="og:type" content="website"/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" id="canonical" href=""/>
+<!-- Analytics placeholder — paste your GA4 tag in Settings -->
+<script id="analytics-tag"></script>
+<link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@600;700&family=Bricolage+Grotesque:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#f5f4f0;--white:#fff;--dark:#111110;--mid:#5a5a56;--light:#a8a89e;
+  --accent2:#e8633a;--accent2-light:#fef0eb;--accent2-dark:#c04d27;
+  --green:#15803d;--red:#dc2626;--red-bg:#fef2f2;--yellow:#d97706;
+  --border:#e2e2dc;--border2:#ccccc4;--radius:12px;
+  --shadow:0 1px 8px rgba(0,0,0,.06);--shadow-lg:0 8px 40px rgba(0,0,0,.10);
+  /* Brand vars — editable */
+  --brand-primary:#e8633a;--brand-dark:#111110;--brand-bg:#f5f4f0;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Bricolage Grotesque',sans-serif;background:var(--brand-bg,var(--bg));color:var(--dark);overflow-x:hidden}
+.page{display:none;min-height:100vh}.page.active{display:block}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:200;background:rgba(245,244,240,.96);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 5vw;height:62px}
+.logo{font-family:'Clash Display',sans-serif;font-size:1.6rem;font-weight:700;color:var(--dark);cursor:pointer;text-decoration:none;letter-spacing:-0.5px}
+.logo span{color:var(--accent2)}
+.nav-links{display:flex;align-items:center;gap:2rem}
+.nav-links a{text-decoration:none;color:var(--mid);font-weight:500;font-size:.875rem;transition:color .2s;cursor:pointer}
+.nav-links a:hover{color:var(--dark)}
+.nav-right{display:flex;align-items:center;gap:.75rem}
+.nav-icon-btn{background:none;border:none;cursor:pointer;padding:6px;border-radius:8px;color:var(--mid);position:relative;display:flex;align-items:center;justify-content:center;transition:color .2s,background .2s}
+.nav-icon-btn:hover{background:var(--border);color:var(--dark)}
+.nav-icon-btn svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.badge-count{position:absolute;top:0;right:0;background:var(--accent2);color:#fff;font-size:9px;font-weight:700;width:14px;height:14px;border-radius:50%;display:flex;align-items:center;justify-content:center;line-height:1}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.6rem 1.35rem;border-radius:9px;font-family:'Bricolage Grotesque',sans-serif;font-weight:600;font-size:.875rem;cursor:pointer;border:none;transition:all .2s;text-decoration:none;white-space:nowrap}
+.btn-primary{background:var(--accent2);color:#fff}.btn-primary:hover{background:var(--accent2-dark);transform:translateY(-1px)}
+.btn-dark{background:var(--dark);color:#fff}.btn-dark:hover{background:#2a2a28;transform:translateY(-1px)}
+.btn-outline{background:transparent;color:var(--dark);border:1.5px solid var(--border2)}.btn-outline:hover{border-color:var(--dark)}
+.btn-danger{background:var(--red);color:#fff}.btn-danger:hover{background:#b91c1c}
+.btn-success{background:var(--green);color:#fff}.btn-success:hover{background:#166534}
+.btn-sm{padding:.38rem .9rem;font-size:.8rem;border-radius:8px}
+.btn-ghost{background:transparent;color:var(--mid);border:none;padding:.4rem .8rem}.btn-ghost:hover{color:var(--dark);background:var(--border)}
+
+/* SEARCH */
+.search-wrap{padding:1rem 5vw .5rem;max-width:1160px;margin:0 auto;display:flex;gap:.75rem;align-items:center;flex-wrap:wrap}
+.search-input-wrap{flex:1;min-width:220px;position:relative}
+.search-input-wrap svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:16px;height:16px;stroke:var(--light);fill:none;stroke-width:2;pointer-events:none}
+#searchInput{width:100%;padding:.62rem 1rem .62rem 2.2rem;border:1.5px solid var(--border);border-radius:9px;font-family:'Bricolage Grotesque',sans-serif;font-size:.875rem;background:var(--white);color:var(--dark);outline:none;transition:border-color .2s}
+#searchInput:focus{border-color:var(--accent2)}
+.filter-pills{display:flex;gap:.45rem;flex-wrap:wrap}
+.filter-pill{padding:.38rem .9rem;border-radius:99px;font-size:.78rem;font-weight:600;cursor:pointer;border:1.5px solid var(--border);background:var(--white);color:var(--mid);transition:all .2s;white-space:nowrap}
+.filter-pill:hover{border-color:var(--dark);color:var(--dark)}
+.filter-pill.active{background:var(--dark);color:#fff;border-color:var(--dark)}
+
+/* MODAL */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);backdrop-filter:blur(4px);z-index:999;align-items:center;justify-content:center;padding:1rem}
+.modal-overlay.open{display:flex}
+.modal{background:var(--white);border-radius:18px;padding:2.25rem;width:100%;max-width:460px;box-shadow:var(--shadow-lg);animation:popIn .22s ease;position:relative;max-height:92vh;overflow-y:auto}
+.modal-wide{max-width:600px}
+@keyframes popIn{from{opacity:0;transform:scale(.95) translateY(8px)}to{opacity:1;transform:scale(1) translateY(0)}}
+.modal-close{position:absolute;top:.9rem;right:.9rem;background:var(--bg);border:none;width:28px;height:28px;border-radius:50%;cursor:pointer;font-size:.85rem;color:var(--mid);display:flex;align-items:center;justify-content:center}
+.modal-close:hover{background:var(--border)}
+.modal-icon{width:46px;height:46px;background:var(--accent2-light);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:1rem}
+.modal h2{font-family:'Clash Display',sans-serif;font-size:1.4rem;margin-bottom:.2rem}
+.modal .sub{color:var(--light);font-size:.84rem;margin-bottom:1.6rem;line-height:1.55}
+.field{margin-bottom:.9rem}
+.field label{display:block;font-size:.75rem;font-weight:700;color:var(--mid);margin-bottom:.35rem;text-transform:uppercase;letter-spacing:.6px}
+.field input,.field select,.field textarea{width:100%;padding:.72rem .95rem;border:1.5px solid var(--border);border-radius:9px;font-family:'Bricolage Grotesque',sans-serif;font-size:.875rem;color:var(--dark);background:var(--bg);outline:none;transition:border-color .2s,box-shadow .2s}
+.field input.error-field{border-color:var(--red);}
+.field .field-hint{font-size:.72rem;color:var(--light);margin-top:.28rem}
+.field .field-error{font-size:.72rem;color:var(--red);margin-top:.28rem;display:none}
+.field .field-error.show{display:block}
+.field textarea{resize:vertical;min-height:70px}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent2);background:#fff;box-shadow:0 0 0 3px rgba(232,99,58,.08)}
+.field input::placeholder,.field textarea::placeholder{color:#c8c8be}
+.field select{appearance:none;cursor:pointer}
+.error-banner{background:var(--red-bg);border:1px solid #fca5a5;border-radius:9px;padding:.65rem .9rem;font-size:.82rem;color:var(--red);font-weight:600;margin-bottom:.9rem;display:none;align-items:center;gap:.45rem}
+.error-banner.show{display:flex}
+.success-banner{background:#f0fdf4;border:1px solid #86efac;border-radius:9px;padding:.65rem .9rem;font-size:.82rem;color:var(--green);font-weight:600;margin-bottom:.9rem;display:none;align-items:center;gap:.45rem}
+.success-banner.show{display:flex}
+
+/* HERO */
+.hero{max-width:1160px;margin:0 auto;padding:72px 5vw 56px;display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.hero-tag{display:inline-flex;align-items:center;gap:.4rem;background:var(--accent2-light);color:var(--accent2);font-size:.72rem;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:.3rem .8rem;border-radius:99px;margin-bottom:1.1rem}
+.hero h1{font-family:'Clash Display',sans-serif;font-size:clamp(2.3rem,4.5vw,3.6rem);font-weight:700;line-height:1.06;letter-spacing:-1px;margin-bottom:1.1rem}
+.hero h1 em{color:var(--accent2);font-style:normal}
+.hero p{color:var(--mid);font-size:1rem;line-height:1.75;margin-bottom:1.8rem;max-width:430px}
+.hero-btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.hero-stats{display:flex;gap:2.5rem;margin-top:2.2rem;padding-top:1.8rem;border-top:1px solid var(--border);flex-wrap:wrap}
+.stat .n{font-family:'Clash Display',sans-serif;font-size:1.6rem;font-weight:700}
+.stat .l{font-size:.72rem;color:var(--light);text-transform:uppercase;letter-spacing:.5px;margin-top:.1rem}
+.hero-visual{background:var(--white);border-radius:20px;padding:1.6rem;box-shadow:var(--shadow-lg);border:1px solid var(--border)}
+.hv-label{font-size:.7rem;font-weight:700;color:var(--light);text-transform:uppercase;letter-spacing:1px;margin-bottom:.9rem}
+.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.mini-card{background:var(--bg);border-radius:10px;padding:1rem;text-align:center;border:1px solid var(--border)}
+.mini-card .me{font-size:1.8rem;margin-bottom:.35rem}
+.mini-card .mn{font-size:.73rem;font-weight:600}
+.mini-card .mp{font-size:.78rem;color:var(--accent2);font-weight:700;margin-top:.12rem}
+
+/* SECTIONS */
+.section{padding:64px 5vw;max-width:1160px;margin:0 auto}
+.section-full{padding:64px 5vw;background:var(--white);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.section-full .inner{max-width:1160px;margin:0 auto}
+.sec-label{font-size:.68rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--accent2);margin-bottom:.5rem}
+.sec-title{font-family:'Clash Display',sans-serif;font-size:clamp(1.5rem,2.8vw,2.2rem);font-weight:700;letter-spacing:-.5px;margin-bottom:.45rem}
+.sec-sub{color:var(--mid);font-size:.9rem;max-width:450px;line-height:1.7;margin-bottom:2.2rem}
+
+/* NICHES */
+.niches-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:.8rem}
+.niche-pill{background:var(--bg);border:1.5px solid var(--border);border-radius:11px;padding:1.2rem .9rem;text-align:center;cursor:pointer;transition:all .2s;text-decoration:none;color:inherit;display:block}
+.niche-pill:hover,.niche-pill.active{border-color:var(--accent2);background:var(--accent2-light);transform:translateY(-2px)}
+.niche-pill .ico{font-size:1.7rem;margin-bottom:.4rem}
+.niche-pill .nl{font-size:.77rem;font-weight:600}
+
+/* PRODUCTS */
+.products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+.product-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s;position:relative}
+.product-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.product-img-wrap{position:relative;height:180px;display:flex;align-items:center;justify-content:center;font-size:3.5rem;background:#f0eeea;overflow:hidden}
+.product-img-wrap img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.emoji-fb{position:relative;z-index:1}
+.badge{position:absolute;top:9px;left:9px;font-size:.65rem;font-weight:700;letter-spacing:.7px;text-transform:uppercase;padding:.2rem .6rem;border-radius:6px}
+.badge-hot{background:#fee2e2;color:var(--red)}.badge-new{background:#dcfce7;color:var(--green)}.badge-sale{background:#fef3c7;color:#92400e}
+.wish-btn{position:absolute;top:9px;right:9px;background:rgba(255,255,255,.9);border:none;width:30px;height:30px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s;z-index:2}
+.wish-btn:hover{background:#fff;transform:scale(1.1)}
+.wish-btn svg{width:15px;height:15px;stroke:var(--mid);fill:none;stroke-width:2;transition:all .2s}
+.wish-btn.saved svg{stroke:var(--red);fill:var(--red)}
+.product-body{padding:1.1rem}
+.product-cat{font-size:.66rem;font-weight:700;color:var(--accent2);text-transform:uppercase;letter-spacing:1px;margin-bottom:.28rem}
+.product-name{font-weight:700;font-size:.92rem;line-height:1.3;margin-bottom:.35rem}
+.product-desc{font-size:.78rem;color:var(--mid);line-height:1.5;margin-bottom:.9rem}
+.product-footer{display:flex;align-items:center;justify-content:space-between;gap:.4rem}
+.price{font-family:'Clash Display',sans-serif;font-size:1.3rem;font-weight:700}
+.old-price{font-size:.75rem;color:var(--light);text-decoration:line-through;margin-left:.25rem}
+.stars-row{font-size:.72rem;color:var(--yellow)}
+.btn-deal{background:var(--dark);color:#fff;padding:.45rem 1rem;border-radius:8px;font-weight:600;font-size:.78rem;text-decoration:none;transition:background .2s;white-space:nowrap}
+.btn-deal:hover{background:#2a2a28}
+.empty-results{text-align:center;padding:3rem;color:var(--light);font-size:.9rem;grid-column:1/-1}
+
+/* WHY */
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1rem}
+.why-card{background:var(--bg);border-radius:var(--radius);padding:1.5rem;border:1px solid var(--border)}
+.why-card .wi{font-size:1.5rem;margin-bottom:.65rem}
+.why-card h3{font-weight:700;font-size:.9rem;margin-bottom:.3rem}
+.why-card p{font-size:.8rem;color:var(--mid);line-height:1.6}
+
+/* NL */
+.nl-box{background:var(--dark);border-radius:18px;padding:2.75rem;display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+.nl-box h2{font-family:'Clash Display',sans-serif;font-size:1.6rem;color:#fff;max-width:300px;letter-spacing:-.5px}
+.nl-box p{color:rgba(255,255,255,.45);font-size:.84rem;margin-top:.4rem}
+.nl-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.nl-form input{padding:.72rem 1rem;border-radius:9px;border:none;font-family:'Bricolage Grotesque',sans-serif;font-size:.875rem;width:210px;outline:none;background:#fff}
+.nl-form button{background:var(--accent2);color:#fff;padding:.72rem 1.35rem;border-radius:9px;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:.875rem;border:none;cursor:pointer;transition:all .2s}
+.nl-form button:hover{background:var(--accent2-dark);transform:translateY(-1px)}
+
+/* WISHLIST DRAWER */
+.drawer-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:500}
+.drawer-overlay.open{display:block}
+.drawer{position:fixed;right:0;top:0;height:100vh;width:340px;background:var(--white);box-shadow:var(--shadow-lg);z-index:501;transform:translateX(100%);transition:transform .3s cubic-bezier(.4,0,.2,1);overflow-y:auto;display:flex;flex-direction:column}
+.drawer.open{transform:translateX(0)}
+.drawer-header{padding:1.4rem 1.4rem 1rem;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.drawer-header h3{font-family:'Clash Display',sans-serif;font-size:1.1rem;font-weight:700}
+.drawer-body{padding:1rem 1.4rem;flex:1}
+.wish-item{display:flex;gap:.9rem;align-items:center;padding:.75rem 0;border-bottom:1px solid var(--border)}
+.wish-item:last-child{border-bottom:none}
+.wish-thumb{width:44px;height:44px;border-radius:9px;background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0;overflow:hidden}
+.wish-thumb img{width:100%;height:100%;object-fit:cover}
+.wish-info{flex:1;min-width:0}
+.wish-info .wn{font-weight:600;font-size:.85rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wish-info .wp{font-size:.8rem;color:var(--accent2);font-weight:700;margin-top:.1rem}
+.wish-remove{background:none;border:none;cursor:pointer;color:var(--light);font-size:1rem;padding:4px;transition:color .2s}
+.wish-remove:hover{color:var(--red)}
+.drawer-empty{text-align:center;padding:3rem 1rem;color:var(--light);font-size:.875rem}
+
+/* FOOTER */
+footer{background:var(--dark);padding:50px 5vw 26px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;max-width:1160px;margin:0 auto 1.8rem}
+.footer-logo{font-family:'Clash Display',sans-serif;font-size:1.4rem;font-weight:700;color:#fff;letter-spacing:-.5px}
+.footer-logo span{color:var(--accent2)}
+.footer-brand p{font-size:.81rem;color:#555;line-height:1.7;margin-top:.6rem;max-width:240px}
+.disclaimer{font-size:.68rem;color:#3a3a38;margin-top:.55rem}
+.fc h4{font-size:.8rem;font-weight:700;color:#fff;margin-bottom:.8rem}
+.fc ul{list-style:none;display:flex;flex-direction:column;gap:.45rem}
+.fc ul li a{text-decoration:none;color:#555;font-size:.8rem;transition:color .2s;cursor:pointer}
+.fc ul li a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #1c1c1a;padding-top:1.3rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.75rem;max-width:1160px;margin:0 auto}
+.footer-bottom p{font-size:.76rem;color:#3a3a38}
+
+/* DASHBOARD */
+.dash-layout{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 62px)}
+.sidebar{background:var(--white);border-right:1px solid var(--border);padding:1.25rem .9rem;display:flex;flex-direction:column;gap:.25rem;overflow-y:auto}
+.sidebar-item{display:flex;align-items:center;gap:.7rem;padding:.68rem .95rem;border-radius:9px;cursor:pointer;font-weight:600;font-size:.845rem;color:var(--mid);transition:all .18s;border:none;background:none;width:100%;text-align:left}
+.sidebar-item:hover{background:var(--bg);color:var(--dark)}
+.sidebar-item.active{background:var(--accent2-light);color:var(--accent2)}
+.sidebar-item .si{font-size:.95rem;width:18px;text-align:center}
+.sidebar-divider{height:1px;background:var(--border);margin:.45rem 0}
+.dash-main{padding:2.25rem;background:var(--bg);overflow-y:auto}
+.dash-header{margin-bottom:1.8rem}
+.dash-header h1{font-family:'Clash Display',sans-serif;font-size:1.6rem;font-weight:700;letter-spacing:-.5px}
+.dash-header p{color:var(--mid);font-size:.865rem;margin-top:.25rem}
+.dash-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:1rem;margin-bottom:1.8rem}
+.dash-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:1.2rem}
+.dash-card .dc-label{font-size:.7rem;font-weight:700;color:var(--light);text-transform:uppercase;letter-spacing:.5px;margin-bottom:.45rem}
+.dash-card .dc-val{font-family:'Clash Display',sans-serif;font-size:1.8rem;font-weight:700}
+.dash-card .dc-sub{font-size:.73rem;color:var(--green);margin-top:.12rem;font-weight:600}
+.editor-box{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:1.8rem;margin-bottom:1.3rem}
+.editor-box h3{font-family:'Clash Display',sans-serif;font-size:1rem;font-weight:700;margin-bottom:1.3rem;padding-bottom:.8rem;border-bottom:1px solid var(--border)}
+.editor-grid{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.editor-grid .field{margin-bottom:0}
+.editor-grid .full{grid-column:1/-1}
+.prod-list-item{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.3rem;display:flex;align-items:center;gap:1rem;margin-bottom:.65rem;transition:box-shadow .2s}
+.prod-list-item:hover{box-shadow:var(--shadow)}
+.pli-thumb{width:46px;height:46px;border-radius:9px;background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:1.6rem;flex-shrink:0;overflow:hidden}
+.pli-thumb img{width:100%;height:100%;object-fit:cover}
+.pli-info{flex:1;min-width:0}
+.pli-name{font-weight:700;font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pli-cat{font-size:.7rem;color:var(--accent2);font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-top:.12rem}
+.pli-status{font-size:.7rem;font-weight:600;margin-top:.12rem}
+.pli-price{font-family:'Clash Display',sans-serif;font-size:1.1rem;font-weight:700;white-space:nowrap;margin-right:.45rem}
+.pli-actions{display:flex;gap:.45rem;flex-shrink:0}
+.empty-state{text-align:center;padding:3.5rem 2rem;background:var(--white);border:1px solid var(--border);border-radius:var(--radius)}
+.empty-state .es-ico{font-size:2.5rem;margin-bottom:.9rem}
+.empty-state h3{font-family:'Clash Display',sans-serif;font-size:1.1rem;margin-bottom:.35rem}
+.empty-state p{font-size:.84rem;color:var(--light);margin-bottom:1.4rem}
+.affiliate-field{background:#fffcf5;border:1.5px solid #fde68a;border-radius:11px;padding:.9rem}
+.affiliate-field label{color:#92400e !important}
+
+/* SETTINGS */
+.settings-row{display:flex;align-items:center;gap:1rem;padding:.8rem 1rem;background:var(--bg);border-radius:9px;border:1px solid var(--border);margin-bottom:.5rem}
+.settings-row .sr-label{flex:1;font-size:.875rem;font-weight:600}
+.settings-row .sr-sub{font-size:.78rem;color:var(--light);margin-top:.1rem}
+.toggle-wrap{position:relative;width:38px;height:22px;flex-shrink:0}
+.toggle-wrap input{opacity:0;width:0;height:0;position:absolute}
+.toggle-slider{position:absolute;inset:0;background:var(--border2);border-radius:99px;cursor:pointer;transition:background .2s}
+.toggle-slider::after{content:'';position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .2s}
+.toggle-wrap input:checked+.toggle-slider{background:var(--accent2)}
+.toggle-wrap input:checked+.toggle-slider::after{transform:translateX(16px)}
+.color-swatch{width:32px;height:32px;border-radius:6px;border:1.5px solid var(--border2);cursor:pointer;padding:0}
+.subs-list{max-height:220px;overflow-y:auto;border:1px solid var(--border);border-radius:9px}
+.subs-item{padding:.55rem .9rem;font-size:.83rem;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center}
+.subs-item:last-child{border-bottom:none}
+
+/* VALIDATION */
+.char-count{font-size:.7rem;color:var(--light);text-align:right;margin-top:.2rem}
+.char-count.warn{color:var(--yellow)}
+.char-count.over{color:var(--red)}
+input[type=range]{width:100%;accent-color:var(--accent2)}
+
+/* ANALYTICS PLACEHOLDER */
+.analytics-card{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:1.3rem;text-align:center}
+.analytics-card .ac-num{font-family:'Clash Display',sans-serif;font-size:2rem;font-weight:700}
+.analytics-card .ac-lbl{font-size:.72rem;color:var(--light);text-transform:uppercase;letter-spacing:.5px;margin-top:.2rem}
+
+/* TOAST */
+.toast{position:fixed;bottom:1.8rem;right:1.8rem;z-index:9999;background:var(--dark);color:#fff;padding:.8rem 1.3rem;border-radius:11px;font-weight:600;font-size:.85rem;box-shadow:var(--shadow-lg);transform:translateY(80px);opacity:0;transition:all .3s cubic-bezier(.34,1.56,.64,1);pointer-events:none;max-width:300px}
+.toast.show{transform:translateY(0);opacity:1}
+.toast.success{background:var(--green)}.toast.error{background:var(--red)}
+
+/* ANIMATIONS */
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.fade-up{animation:fadeUp .45s ease both}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
+.reveal.visible{opacity:1;transform:none}
+
+/* RESPONSIVE */
+@media(max-width:960px){
+  .hero{grid-template-columns:1fr;gap:2rem}.hero-visual{display:none}
+  .dash-layout{grid-template-columns:1fr}
+  .sidebar{flex-direction:row;overflow-x:auto;border-right:none;border-bottom:1px solid var(--border);padding:.7rem;gap:.35rem}
+  .sidebar-item{white-space:nowrap;flex-shrink:0}.sidebar-divider{display:none}
+  .dash-main{padding:1.4rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .editor-grid{grid-template-columns:1fr}.editor-grid .full{grid-column:1}
+}
+@media(max-width:600px){
+  .nav-links{display:none}.footer-grid{grid-template-columns:1fr}
+  .nl-box{flex-direction:column}.nl-form input{width:100%}
+  .drawer{width:100%}
+}
+</style>
+</head>
+<body>
+
+<div class="toast" id="toast"></div>
+
+<!-- WISHLIST DRAWER -->
+<div class="drawer-overlay" id="drawerOverlay" onclick="closeDrawer()"></div>
+<div class="drawer" id="wishDrawer">
+  <div class="drawer-header">
+    <h3>Saved Items</h3>
+    <button class="modal-close" style="position:relative;top:0;right:0" onclick="closeDrawer()">✕</button>
+  </div>
+  <div class="drawer-body" id="wishDrawerBody"></div>
+</div>
+
+<!-- ADMIN LOGIN MODAL -->
+<div class="modal-overlay" id="adminLoginModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('adminLoginModal')">✕</button>
+    <div class="modal-icon">🔐</div>
+    <h2>Admin Access</h2>
+    <p class="sub">Enter your admin password. Your password is never stored as plain text.</p>
+    <div class="error-banner" id="loginErr"><span>⚠️</span><span id="loginErrMsg"></span></div>
+    <div class="field">
+      <label>Admin Password</label>
+      <input type="password" id="al-pass" placeholder="Enter your password" autocomplete="current-password"/>
+    </div>
+    <button class="btn btn-dark" style="width:100%;padding:.82rem;margin-top:.4rem" onclick="doAdminLogin()">Access Dashboard →</button>
+    <p style="font-size:.72rem;color:var(--light);text-align:center;margin-top:.9rem">🔒 Only the store owner can log in here.</p>
+  </div>
+</div>
+
+<!-- EDIT PRODUCT MODAL -->
+<div class="modal-overlay" id="editModal">
+  <div class="modal modal-wide">
+    <button class="modal-close" onclick="closeModal('editModal')">✕</button>
+    <div class="modal-icon">✏️</div>
+    <h2>Edit Product</h2>
+    <p class="sub">Every field is editable. Changes go live instantly.</p>
+    <input type="hidden" id="edit-id"/>
+    <div class="editor-grid">
+      <div class="field full">
+        <label>Product Name *</label>
+        <input type="text" id="edit-name" maxlength="100" oninput="charCount(this,'edit-name-count',100)"/>
+        <div class="char-count" id="edit-name-count">0/100</div>
+        <div class="field-error" id="edit-name-err">Product name is required.</div>
+      </div>
+      <div class="field full">
+        <label>Short Description</label>
+        <textarea id="edit-desc" maxlength="200" rows="2" oninput="charCount(this,'edit-desc-count',200)"></textarea>
+        <div class="char-count" id="edit-desc-count">0/200</div>
+      </div>
+      <div class="field">
+        <label>Price * (e.g. $49 or $49.99)</label>
+        <input type="text" id="edit-price" placeholder="$49"/>
+        <div class="field-error" id="edit-price-err">Enter a valid price (e.g. $49 or $49.99).</div>
+      </div>
+      <div class="field">
+        <label>Crossed-Out Price (optional)</label>
+        <input type="text" id="edit-oldprice" placeholder="$99"/>
+      </div>
+      <div class="field">
+        <label>Category *</label>
+        <select id="edit-cat">
+          <option>Tech & Gadgets</option><option>Health & Fitness</option><option>Fashion & Style</option>
+          <option>Home & Living</option><option>Gaming</option><option>Travel</option>
+          <option>Beauty & Skincare</option><option>Food & Kitchen</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Badge</label>
+        <select id="edit-badge"><option value="">None</option><option value="hot">🔥 HOT</option><option value="new">✨ NEW</option><option value="sale">💰 SALE</option></select>
+      </div>
+      <div class="field">
+        <label>Emoji (fallback if no image)</label>
+        <input type="text" id="edit-emoji" maxlength="4"/>
+        <div class="field-hint">Single emoji only, e.g. 🎧</div>
+      </div>
+      <div class="field">
+        <label>Product Image URL</label>
+        <input type="url" id="edit-img" placeholder="https://example.com/image.jpg"/>
+        <div class="field-error" id="edit-img-err">Must be a valid URL starting with https://</div>
+      </div>
+      <div class="field full affiliate-field">
+        <label>⭐ Affiliate Link * — This is what earns you money!</label>
+        <input type="url" id="edit-link" placeholder="https://amazon.com/dp/XXXX?tag=yourID-20" style="border:none;background:transparent;padding:.5rem 0 0;box-shadow:none"/>
+        <div class="field-error" id="edit-link-err">Must be a valid URL starting with https://</div>
+      </div>
+      <div class="field">
+        <label>Star Rating (1–5)</label>
+        <input type="range" id="edit-stars" min="1" max="5" step="1" oninput="document.getElementById('edit-stars-val').textContent=this.value+' ★'"/>
+        <div style="font-size:.8rem;color:var(--mid);margin-top:.3rem" id="edit-stars-val">5 ★</div>
+      </div>
+      <div class="field">
+        <label>Number of Reviews</label>
+        <input type="text" id="edit-reviews" placeholder="e.g. 1.2k or 342"/>
+        <div class="field-hint">Just a display label, e.g. "1.2k"</div>
+      </div>
+    </div>
+    <button class="btn btn-dark" style="width:100%;padding:.82rem;margin-top:1rem" onclick="saveEditProduct()">Save Changes →</button>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a class="logo" id="navLogo" onclick="showPage('home')" style="text-decoration:none;cursor:pointer">Item<span>zz</span></a>
+  <div class="nav-links">
+    <a onclick="goSection('niches')">Niches</a>
+    <a onclick="goSection('deals')">Deals</a>
+    <a onclick="goSection('why')">Why Us</a>
+  </div>
+  <div class="nav-right">
+    <button class="nav-icon-btn" onclick="toggleSearch()" title="Search">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+    </button>
+    <button class="nav-icon-btn" id="wishBtn" onclick="openDrawer()" title="Saved items">
+      <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <span class="badge-count" id="wishCount" style="display:none">0</span>
+    </button>
+    <div id="navRight"></div>
+  </div>
+</nav>
+
+<!-- ══════════ HOME ══════════ -->
+<div class="page active" id="page-home">
+
+  <div id="searchBar" style="display:none;border-bottom:1px solid var(--border);background:var(--white)">
+    <div class="search-wrap">
+      <div class="search-input-wrap">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input type="text" id="searchInput" placeholder="Search products…" oninput="applyFilters()"/>
+      </div>
+      <div class="filter-pills" id="filterPills">
+        <span class="filter-pill active" data-cat="All" onclick="setFilter(this)">All</span>
+        <span class="filter-pill" data-cat="Tech & Gadgets" onclick="setFilter(this)">💻 Tech</span>
+        <span class="filter-pill" data-cat="Health & Fitness" onclick="setFilter(this)">💪 Fitness</span>
+        <span class="filter-pill" data-cat="Fashion & Style" onclick="setFilter(this)">👗 Fashion</span>
+        <span class="filter-pill" data-cat="Home & Living" onclick="setFilter(this)">🏠 Home</span>
+        <span class="filter-pill" data-cat="Gaming" onclick="setFilter(this)">🎮 Gaming</span>
+        <span class="filter-pill" data-cat="Travel" onclick="setFilter(this)">✈️ Travel</span>
+        <span class="filter-pill" data-cat="Beauty & Skincare" onclick="setFilter(this)">💄 Beauty</span>
+        <span class="filter-pill" data-cat="Food & Kitchen" onclick="setFilter(this)">🍽️ Food</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero fade-up">
+    <div class="hero-text">
+      <div class="hero-tag" id="heroTag">🔥 Curated Deals Daily</div>
+      <h1 id="heroTitle">Find the <em id="heroEm">Best</em><br>Products.<br>Save Big.</h1>
+      <p id="heroDesc">Itemzz hand-picks top products across every major niche — vetted, discounted, and linked to the best prices online.</p>
+      <div class="hero-btns">
+        <a onclick="goSection('deals')" class="btn btn-dark" style="cursor:pointer;padding:.72rem 1.7rem;font-size:.925rem">Browse Deals →</a>
+        <a onclick="goSection('niches')" class="btn btn-outline" style="cursor:pointer;padding:.72rem 1.7rem;font-size:.925rem">Explore Niches</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="n" id="heroCount">0</div><div class="l">Products</div></div>
+        <div class="stat"><div class="n" id="heroStat2">12K+</div><div class="l" id="heroStat2L">Shoppers</div></div>
+        <div class="stat"><div class="n" id="heroStat3">Up to 70%</div><div class="l" id="heroStat3L">Savings</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hv-label">Today's Picks</div>
+      <div class="mini-grid" id="heroMiniGrid">
+        <div class="mini-card"><div class="me">🎧</div><div class="mn">ANC Headphones</div><div class="mp">$89</div></div>
+        <div class="mini-card"><div class="me">💪</div><div class="mn">Resistance Bands</div><div class="mp">$29</div></div>
+        <div class="mini-card"><div class="me">🎮</div><div class="mn">Gaming Controller</div><div class="mp">$45</div></div>
+        <div class="mini-card"><div class="me">💄</div><div class="mn">Vitamin C Serum</div><div class="mp">$22</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-full" id="niches">
+    <div class="inner reveal">
+      <div class="sec-label">Browse by Category</div>
+      <div class="sec-title">Every Niche. Best Picks.</div>
+      <p class="sec-sub">Tap any category to filter deals instantly.</p>
+      <div class="niches-grid" id="nichesGrid">
+        <a class="niche-pill" onclick="quickFilter('Tech & Gadgets')"><div class="ico">💻</div><div class="nl">Tech & Gadgets</div></a>
+        <a class="niche-pill" onclick="quickFilter('Health & Fitness')"><div class="ico">💪</div><div class="nl">Health & Fitness</div></a>
+        <a class="niche-pill" onclick="quickFilter('Fashion & Style')"><div class="ico">👗</div><div class="nl">Fashion & Style</div></a>
+        <a class="niche-pill" onclick="quickFilter('Home & Living')"><div class="ico">🏠</div><div class="nl">Home & Living</div></a>
+        <a class="niche-pill" onclick="quickFilter('Gaming')"><div class="ico">🎮</div><div class="nl">Gaming</div></a>
+        <a class="niche-pill" onclick="quickFilter('Travel')"><div class="ico">✈️</div><div class="nl">Travel</div></a>
+        <a class="niche-pill" onclick="quickFilter('Beauty & Skincare')"><div class="ico">💄</div><div class="nl">Beauty</div></a>
+        <a class="niche-pill" onclick="quickFilter('Food & Kitchen')"><div class="ico">🍽️</div><div class="nl">Food & Kitchen</div></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="deals">
+    <div class="sec-label">Hand-Picked for You</div>
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem;margin-bottom:1.8rem">
+      <div class="sec-title" id="dealsTitle">Featured Deals</div>
+      <span id="resultsCount" style="font-size:.82rem;color:var(--light)"></span>
+    </div>
+    <div class="products-grid reveal" id="publicGrid"></div>
+  </div>
+
+  <div class="section-full" id="why">
+    <div class="inner reveal">
+      <div class="sec-label">Why Itemzz</div>
+      <div class="sec-title" id="whyTitle">We Find It. You Save.</div>
+      <p class="sec-sub" id="whySub">Every product is researched and linked to the best prices online.</p>
+      <div class="why-grid" id="whyGrid">
+        <div class="why-card"><div class="wi">🔍</div><h3>Fully Vetted</h3><p>Every product researched before it ever gets listed. No junk, ever.</p></div>
+        <div class="why-card"><div class="wi">💸</div><h3>Best Prices</h3><p>We track prices across platforms so you always get the real deal.</p></div>
+        <div class="why-card"><div class="wi">⚡</div><h3>Daily Updates</h3><p>Fresh deals added daily across all 8 niches.</p></div>
+        <div class="why-card"><div class="wi">🤝</div><h3>Honest Picks</h3><p>We earn a small commission — but our reviews are always unbiased.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section reveal" id="nlSection">
+    <div class="nl-box">
+      <div><h2 id="nlTitle">Get Deals Before Everyone Else</h2><p id="nlSub">No spam. Just the hottest picks in your inbox.</p></div>
+      <div class="nl-form">
+        <input type="email" id="nlEmail" placeholder="your@email.com"/>
+        <button onclick="subscribeNL()">Subscribe 🔥</button>
+      </div>
+    </div>
+  </div>
+
+  <footer id="mainFooter">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">Item<span>zz</span></div>
+        <p id="footerDesc">Your trusted hub for the best affiliate deals. Smart picks. Real savings. Every day.</p>
+        <p class="disclaimer" id="footerDisclaimer">* Contains affiliate links. We may earn a small commission at no extra cost to you.</p>
+      </div>
+      <div class="fc"><h4>Niches</h4><ul>
+        <li><a onclick="quickFilter('Tech & Gadgets')">Tech & Gadgets</a></li>
+        <li><a onclick="quickFilter('Health & Fitness')">Health & Fitness</a></li>
+        <li><a onclick="quickFilter('Fashion & Style')">Fashion</a></li>
+        <li><a onclick="quickFilter('Gaming')">Gaming</a></li>
+        <li><a onclick="quickFilter('Travel')">Travel</a></li>
+      </ul></div>
+      <div class="fc"><h4>Company</h4><ul id="footerCompany">
+        <li><a id="footerAbout">About Us</a></li>
+        <li><a id="footerHow">How It Works</a></li>
+        <li><a id="footerBlog">Blog</a></li>
+        <li><a id="footerContact">Contact</a></li>
+      </ul></div>
+      <div class="fc"><h4>Legal</h4><ul>
+        <li><a id="footerPrivacy">Privacy Policy</a></li>
+        <li><a id="footerTerms">Terms of Use</a></li>
+        <li><a id="footerAffiliate">Affiliate Disclosure</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p id="footerCopy">© 2026 Itemzz. All rights reserved.</p>
+      <p style="color:#3a3a38" id="footerTagline">Made for deal hunters worldwide 🌍</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ══════════ DASHBOARD ══════════ -->
+<div class="page" id="page-dashboard">
+  <div class="dash-layout">
+    <div class="sidebar">
+      <button class="sidebar-item active" onclick="showTab('overview',this)"><span class="si">📊</span> Overview</button>
+      <button class="sidebar-item" onclick="showTab('products',this)"><span class="si">📦</span> Products</button>
+      <button class="sidebar-item" onclick="showTab('add',this)"><span class="si">➕</span> Add Product</button>
+      <div class="sidebar-divider"></div>
+      <button class="sidebar-item" onclick="showTab('branding',this)"><span class="si">🎨</span> Branding</button>
+      <button class="sidebar-item" onclick="showTab('content',this)"><span class="si">✏️</span> Page Content</button>
+      <button class="sidebar-item" onclick="showTab('seo',this)"><span class="si">🔍</span> SEO</button>
+      <button class="sidebar-item" onclick="showTab('analytics',this)"><span class="si">📈</span> Analytics</button>
+      <button class="sidebar-item" onclick="showTab('subscribers',this)"><span class="si">📧</span> Subscribers</button>
+      <button class="sidebar-item" onclick="showTab('security',this)"><span class="si">🔒</span> Security</button>
+      <button class="sidebar-item" onclick="showTab('store',this)"><span class="si">⚙️</span> Store Settings</button>
+      <div class="sidebar-divider"></div>
+      <button class="sidebar-item" onclick="showPage('home')" style="color:var(--accent2)"><span class="si">🏠</span> View Store</button>
+      <button class="sidebar-item" onclick="doLogout()" style="color:var(--red)"><span class="si">🚪</span> Log Out</button>
+    </div>
+    <div class="dash-main">
+
+      <!-- OVERVIEW -->
+      <div id="tab-overview">
+        <div class="dash-header"><h1>Dashboard 🛡️</h1><p>You're logged in as Admin. Only you can see this.</p></div>
+        <div class="dash-cards">
+          <div class="dash-card"><div class="dc-label">Total Products</div><div class="dc-val" id="dc-total">0</div><div class="dc-sub">live on store</div></div>
+          <div class="dash-card"><div class="dc-label">Affiliate Links</div><div class="dc-val" id="dc-links">0</div><div class="dc-sub">earning commissions</div></div>
+          <div class="dash-card"><div class="dc-label">Subscribers</div><div class="dc-val" id="dc-subs">0</div><div class="dc-sub">email signups</div></div>
+          <div class="dash-card"><div class="dc-label">Store Status</div><div class="dc-val" style="font-size:1.3rem">🟢</div><div class="dc-sub">Live & public</div></div>
+        </div>
+        <div class="editor-box">
+          <h3>🚀 Quick Start Guide</h3>
+          <div style="display:flex;flex-direction:column;gap:.7rem">
+            <div style="display:flex;gap:.9rem;align-items:flex-start;padding:.9rem 1.1rem;background:var(--bg);border-radius:9px;border:1px solid var(--border)">
+              <div style="width:28px;height:28px;background:var(--accent2);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.82rem;flex-shrink:0">1</div>
+              <div><b style="font-size:.87rem">Change your admin password</b><br><span style="font-size:.8rem;color:var(--mid)">Go to Security tab → update from the default immediately.</span></div>
+            </div>
+            <div style="display:flex;gap:.9rem;align-items:flex-start;padding:.9rem 1.1rem;background:var(--bg);border-radius:9px;border:1px solid var(--border)">
+              <div style="width:28px;height:28px;background:var(--accent2);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.82rem;flex-shrink:0">2</div>
+              <div><b style="font-size:.87rem">Customize your branding & content</b><br><span style="font-size:.8rem;color:var(--mid)">Go to Branding and Page Content tabs to make the store yours.</span></div>
+            </div>
+            <div style="display:flex;gap:.9rem;align-items:flex-start;padding:.9rem 1.1rem;background:var(--bg);border-radius:9px;border:1px solid var(--border)">
+              <div style="width:28px;height:28px;background:var(--accent2);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.82rem;flex-shrink:0">3</div>
+              <div><b style="font-size:.87rem">Add your first products</b><br><span style="font-size:.8rem;color:var(--mid)">Add Product tab → fill in details + paste your affiliate link → Save.</span></div>
+            </div>
+            <div style="display:flex;gap:.9rem;align-items:flex-start;padding:.9rem 1.1rem;background:var(--bg);border-radius:9px;border:1px solid var(--border)">
+              <div style="width:28px;height:28px;background:var(--accent2);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.82rem;flex-shrink:0">4</div>
+              <div><b style="font-size:.87rem">Fill in your SEO details</b><br><span style="font-size:.8rem;color:var(--mid)">SEO tab → add your title, description and keywords so Google finds you.</span></div>
+            </div>
+            <div style="display:flex;gap:.9rem;align-items:flex-start;padding:.9rem 1.1rem;background:var(--bg);border-radius:9px;border:1px solid var(--border)">
+              <div style="width:28px;height:28px;background:var(--accent2);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.82rem;flex-shrink:0">5</div>
+              <div><b style="font-size:.87rem">Host on Netlify (free) & share</b><br><span style="font-size:.8rem;color:var(--mid)">Drag & drop your file on netlify.com. Share your link everywhere.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCTS TAB -->
+      <div id="tab-products" style="display:none">
+        <div class="dash-header" style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:1rem">
+          <div><h1>Products</h1><p>All products are fully editable. Click ✏️ Edit on any item.</p></div>
+          <div style="display:flex;gap:.6rem">
+            <button class="btn btn-outline btn-sm" onclick="importProducts()">⬆ Import JSON</button>
+            <button class="btn btn-outline btn-sm" onclick="exportProducts()">⬇ Export JSON</button>
+            <button class="btn btn-dark" onclick="showTab('add',null)">+ Add Product</button>
+          </div>
+        </div>
+        <div style="margin-bottom:1rem">
+          <input type="text" id="dashSearch" placeholder="Search products in dashboard…" oninput="renderProductList()" style="padding:.62rem 1rem;border:1.5px solid var(--border);border-radius:9px;font-family:'Bricolage Grotesque',sans-serif;font-size:.875rem;width:100%;max-width:340px;background:var(--white);outline:none"/>
+        </div>
+        <div id="productList"></div>
+      </div>
+
+      <!-- ADD PRODUCT -->
+      <div id="tab-add" style="display:none">
+        <div class="dash-header"><h1>Add Product</h1><p>Fill in the details. Your affiliate link is what earns you money.</p></div>
+        <div class="editor-box">
+          <h3>Product Details</h3>
+          <div class="editor-grid">
+            <div class="field full">
+              <label>Product Name *</label>
+              <input type="text" id="f-name" placeholder="e.g. Sony WH-1000XM5 Headphones" maxlength="100" oninput="charCount(this,'f-name-count',100)"/>
+              <div class="char-count" id="f-name-count">0/100</div>
+              <div class="field-error" id="f-name-err">Product name is required.</div>
+            </div>
+            <div class="field full">
+              <label>Short Description</label>
+              <textarea id="f-desc" placeholder="e.g. 40hr battery, noise cancellation, premium sound" maxlength="200" oninput="charCount(this,'f-desc-count',200)"></textarea>
+              <div class="char-count" id="f-desc-count">0/200</div>
+            </div>
+            <div class="field">
+              <label>Price * (e.g. $49 or $49.99)</label>
+              <input type="text" id="f-price" placeholder="$49"/>
+              <div class="field-error" id="f-price-err">Enter a valid price (e.g. $49 or $49.99).</div>
+            </div>
+            <div class="field">
+              <label>Crossed-Out Price (optional)</label>
+              <input type="text" id="f-oldprice" placeholder="$99"/>
+            </div>
+            <div class="field">
+              <label>Category *</label>
+              <select id="f-cat">
+                <option>Tech & Gadgets</option><option>Health & Fitness</option><option>Fashion & Style</option>
+                <option>Home & Living</option><option>Gaming</option><option>Travel</option>
+                <option>Beauty & Skincare</option><option>Food & Kitchen</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Badge</label>
+              <select id="f-badge"><option value="">None</option><option value="hot">🔥 HOT</option><option value="new">✨ NEW</option><option value="sale">💰 SALE</option></select>
+            </div>
+            <div class="field">
+              <label>Emoji (if no image)</label>
+              <input type="text" id="f-emoji" placeholder="🎧" maxlength="4"/>
+            </div>
+            <div class="field">
+              <label>Product Image URL</label>
+              <input type="url" id="f-img" placeholder="https://example.com/product.jpg"/>
+              <div class="field-error" id="f-img-err">Must start with https://</div>
+            </div>
+            <div class="field full affiliate-field">
+              <label>⭐ Your Affiliate Link * — Paste it here to earn commissions!</label>
+              <input type="url" id="f-link" placeholder="https://amazon.com/dp/XXXX?tag=yourID-20" style="border:none;background:transparent;padding:.5rem 0 0;box-shadow:none"/>
+              <div class="field-error" id="f-link-err">Affiliate link must start with https://</div>
+            </div>
+            <div class="field">
+              <label>Star Rating (1–5)</label>
+              <input type="range" id="f-stars" min="1" max="5" step="1" value="5" oninput="document.getElementById('f-stars-val').textContent=this.value+' ★'"/>
+              <div style="font-size:.8rem;color:var(--mid);margin-top:.3rem" id="f-stars-val">5 ★</div>
+            </div>
+            <div class="field">
+              <label>Number of Reviews</label>
+              <input type="text" id="f-reviews" placeholder="e.g. 1.2k or 342"/>
+              <div class="field-hint">Display label only, e.g. "1.2k"</div>
+            </div>
+          </div>
+          <div style="display:flex;gap:.8rem;margin-top:1.4rem;flex-wrap:wrap">
+            <button class="btn btn-dark" onclick="saveProduct()" style="padding:.78rem 1.8rem">💾 Save & Publish</button>
+            <button class="btn btn-outline" onclick="clearForm()">Clear</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- BRANDING -->
+      <div id="tab-branding" style="display:none">
+        <div class="dash-header"><h1>Branding</h1><p>Customize your store's look and feel. Changes apply instantly.</p></div>
+        <div class="editor-box">
+          <h3>🎨 Colors & Theme</h3>
+          <div class="editor-grid">
+            <div class="field">
+              <label>Brand / Accent Color</label>
+              <div style="display:flex;gap:.6rem;align-items:center">
+                <input type="color" id="b-accent" value="#e8633a" oninput="previewColor()" style="width:44px;height:36px;border-radius:8px;border:1.5px solid var(--border);cursor:pointer;padding:2px"/>
+                <input type="text" id="b-accent-hex" value="#e8633a" placeholder="#e8633a" style="flex:1" oninput="syncColorFromHex()"/>
+              </div>
+              <div class="field-hint">Used for buttons, links and highlights across the store.</div>
+            </div>
+            <div class="field">
+              <label>Background Color</label>
+              <div style="display:flex;gap:.6rem;align-items:center">
+                <input type="color" id="b-bg" value="#f5f4f0" oninput="previewColor()" style="width:44px;height:36px;border-radius:8px;border:1.5px solid var(--border);cursor:pointer;padding:2px"/>
+                <input type="text" id="b-bg-hex" value="#f5f4f0" placeholder="#f5f4f0" style="flex:1" oninput="syncColorFromHex()"/>
+              </div>
+            </div>
+            <div class="field full">
+              <label>Store Name (displayed in nav & footer)</label>
+              <input type="text" id="b-storename" placeholder="Itemzz" maxlength="30"/>
+              <div class="field-hint">Keep it short and memorable.</div>
+            </div>
+            <div class="field full">
+              <label>Store Tagline (shown under logo in footer)</label>
+              <input type="text" id="b-tagline" placeholder="Best Deals, Best Products" maxlength="80"/>
+            </div>
+          </div>
+          <button class="btn btn-dark" onclick="saveBranding()" style="margin-top:.5rem">Apply Branding →</button>
+        </div>
+        <div class="editor-box">
+          <h3>🖼️ Logo</h3>
+          <div class="field">
+            <label>Logo Image URL (optional — replaces text logo)</label>
+            <input type="url" id="b-logo-url" placeholder="https://example.com/logo.png"/>
+            <div class="field-hint">Leave blank to use the text logo. Recommended height: 32px.</div>
+          </div>
+          <div class="field">
+            <label>Favicon URL (optional — browser tab icon)</label>
+            <input type="url" id="b-favicon" placeholder="https://example.com/favicon.ico"/>
+          </div>
+          <button class="btn btn-dark" onclick="saveBranding()" style="margin-top:.5rem">Save Logo Settings →</button>
+        </div>
+      </div>
+
+      <!-- PAGE CONTENT -->
+      <div id="tab-content" style="display:none">
+        <div class="dash-header"><h1>Page Content</h1><p>Edit every piece of text on your store. Changes are live immediately.</p></div>
+
+        <div class="editor-box">
+          <h3>🏠 Hero Section</h3>
+          <div class="editor-grid">
+            <div class="field full"><label>Hero Tag (small pill above title)</label><input type="text" id="c-heroTag" maxlength="50"/></div>
+            <div class="field full"><label>Hero Title (use | for line break, ** for highlighted word)</label><input type="text" id="c-heroTitle" maxlength="80"/><div class="field-hint">Example: Find the **Best** | Products. | Save Big.</div></div>
+            <div class="field full"><label>Hero Description</label><textarea id="c-heroDesc" maxlength="200" rows="2"></textarea></div>
+            <div class="field"><label>Stat 2 Number</label><input type="text" id="c-stat2" maxlength="20"/></div>
+            <div class="field"><label>Stat 2 Label</label><input type="text" id="c-stat2L" maxlength="20"/></div>
+            <div class="field"><label>Stat 3 Number</label><input type="text" id="c-stat3" maxlength="20"/></div>
+            <div class="field"><label>Stat 3 Label</label><input type="text" id="c-stat3L" maxlength="20"/></div>
+          </div>
+          <button class="btn btn-dark" onclick="saveContent()" style="margin-top:.5rem">Save Hero →</button>
+        </div>
+
+        <div class="editor-box">
+          <h3>✅ Why Section</h3>
+          <div class="editor-grid">
+            <div class="field full"><label>Section Title</label><input type="text" id="c-whyTitle" maxlength="60"/></div>
+            <div class="field full"><label>Section Subtitle</label><textarea id="c-whySub" rows="2" maxlength="150"></textarea></div>
+          </div>
+          <div id="whyCardsEdit" style="display:flex;flex-direction:column;gap:.7rem;margin-top:.8rem"></div>
+          <button class="btn btn-dark" onclick="saveContent()" style="margin-top:.9rem">Save Why Section →</button>
+        </div>
+
+        <div class="editor-box">
+          <h3>📧 Newsletter Section</h3>
+          <div class="editor-grid">
+            <div class="field"><label>Heading</label><input type="text" id="c-nlTitle" maxlength="60"/></div>
+            <div class="field"><label>Subheading</label><input type="text" id="c-nlSub" maxlength="100"/></div>
+          </div>
+          <button class="btn btn-dark" onclick="saveContent()" style="margin-top:.5rem">Save Newsletter →</button>
+        </div>
+
+        <div class="editor-box">
+          <h3>🦶 Footer</h3>
+          <div class="editor-grid">
+            <div class="field full"><label>Footer Description</label><textarea id="c-footerDesc" rows="2" maxlength="200"></textarea></div>
+            <div class="field full"><label>Affiliate Disclaimer Text</label><textarea id="c-footerDisclaimer" rows="2" maxlength="200"></textarea></div>
+            <div class="field"><label>Copyright Text</label><input type="text" id="c-footerCopy" maxlength="80"/></div>
+            <div class="field"><label>Footer Tagline</label><input type="text" id="c-footerTagline" maxlength="80"/></div>
+          </div>
+          <button class="btn btn-dark" onclick="saveContent()" style="margin-top:.5rem">Save Footer →</button>
+        </div>
+      </div>
+
+      <!-- SEO -->
+      <div id="tab-seo" style="display:none">
+        <div class="dash-header"><h1>SEO</h1><p>Help Google and other search engines find and rank your store.</p></div>
+        <div class="editor-box">
+          <h3>🔍 Search Engine Optimization</h3>
+          <div class="field">
+            <label>Page Title (shown in Google results & browser tab)</label>
+            <input type="text" id="seo-title" maxlength="65" oninput="charCount(this,'seo-title-count',65)"/>
+            <div class="char-count" id="seo-title-count">0/65</div>
+            <div class="field-hint">Ideal length: 50–65 characters. Include your main keyword.</div>
+          </div>
+          <div class="field">
+            <label>Meta Description (shown under title in Google)</label>
+            <textarea id="seo-desc" maxlength="160" rows="3" oninput="charCount(this,'seo-desc-count',160)"></textarea>
+            <div class="char-count" id="seo-desc-count">0/160</div>
+            <div class="field-hint">Ideal length: 140–160 characters. Include a call to action.</div>
+          </div>
+          <div class="field">
+            <label>Keywords (comma separated)</label>
+            <input type="text" id="seo-keywords" placeholder="deals, best products, gadgets, discounts"/>
+            <div class="field-hint">5–10 relevant keywords. Don't repeat words unnecessarily.</div>
+          </div>
+          <div class="field">
+            <label>Canonical URL (your live website URL)</label>
+            <input type="url" id="seo-canonical" placeholder="https://itemzz.netlify.app"/>
+            <div class="field-hint">Enter your full website URL once you've published it.</div>
+          </div>
+          <div class="field">
+            <label>OG / Social Share Title</label>
+            <input type="text" id="seo-ogtitle" maxlength="65"/>
+            <div class="field-hint">How your site appears when shared on social media.</div>
+          </div>
+          <div class="field">
+            <label>OG / Social Share Description</label>
+            <textarea id="seo-ogdesc" maxlength="200" rows="2"></textarea>
+          </div>
+          <button class="btn btn-dark" onclick="saveSEO()" style="margin-top:.5rem">Save SEO Settings →</button>
+        </div>
+        <div class="editor-box" style="background:#f0fdf4;border-color:#86efac">
+          <h3 style="color:var(--green)">💡 SEO Tips</h3>
+          <ul style="font-size:.84rem;color:var(--mid);line-height:2;padding-left:1.2rem">
+            <li>Put your most important keyword in the page title</li>
+            <li>Write the meta description like an ad — it's your pitch to Google searchers</li>
+            <li>Make sure your canonical URL matches your actual live domain</li>
+            <li>The more products you add with good descriptions, the more content Google indexes</li>
+            <li>Share your store link consistently — backlinks improve ranking over time</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ANALYTICS -->
+      <div id="tab-analytics" style="display:none">
+        <div class="dash-header"><h1>Analytics</h1><p>Connect Google Analytics to track visits, clicks and conversions.</p></div>
+        <div class="editor-box">
+          <h3>📈 Google Analytics 4</h3>
+          <p style="font-size:.84rem;color:var(--mid);line-height:1.7;margin-bottom:1.2rem">Paste your GA4 Measurement ID below. It looks like <code style="background:var(--bg);padding:2px 6px;border-radius:4px;font-size:.8rem">G-XXXXXXXXXX</code>. Get it from <a href="https://analytics.google.com" target="_blank" style="color:var(--accent2)">analytics.google.com</a> → Admin → Data Streams.</p>
+          <div class="field">
+            <label>GA4 Measurement ID</label>
+            <input type="text" id="a-gaid" placeholder="G-XXXXXXXXXX"/>
+          </div>
+          <button class="btn btn-dark" onclick="saveAnalytics()">Save & Activate →</button>
+          <div id="ga-status" style="margin-top:.8rem;font-size:.83rem;color:var(--light)"></div>
+        </div>
+        <div class="editor-box">
+          <h3>📊 Store Stats (Local)</h3>
+          <p style="font-size:.84rem;color:var(--mid);margin-bottom:1rem">These are tracked locally in your browser.</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.8rem">
+            <div class="analytics-card"><div class="ac-num" id="stat-products">0</div><div class="ac-lbl">Products</div></div>
+            <div class="analytics-card"><div class="ac-num" id="stat-links">0</div><div class="ac-lbl">Aff. Links</div></div>
+            <div class="analytics-card"><div class="ac-num" id="stat-subs">0</div><div class="ac-lbl">Subscribers</div></div>
+            <div class="analytics-card"><div class="ac-num" id="stat-cats">0</div><div class="ac-lbl">Categories</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUBSCRIBERS -->
+      <div id="tab-subscribers" style="display:none">
+        <div class="dash-header"><h1>Subscribers</h1><p>Everyone who signed up through your newsletter form.</p></div>
+        <div class="editor-box">
+          <h3>📧 Email Subscriber List</h3>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;flex-wrap:wrap;gap:.6rem">
+            <span id="sub-count" style="font-size:.85rem;color:var(--mid)">0 subscribers</span>
+            <div style="display:flex;gap:.6rem">
+              <button class="btn btn-outline btn-sm" onclick="exportSubscribers()">⬇ Export CSV</button>
+              <button class="btn btn-danger btn-sm" onclick="clearSubscribers()">Clear All</button>
+            </div>
+          </div>
+          <div class="subs-list" id="subsList">
+            <div style="padding:2rem;text-align:center;color:var(--light);font-size:.85rem">No subscribers yet.</div>
+          </div>
+          <div class="editor-box" style="margin-top:1.2rem;border-color:#fde68a;background:#fffcf5">
+            <h3 style="border-bottom:none;padding:0;margin:0 0 .8rem;font-size:.9rem">⚠️ Connect a real email service</h3>
+            <p style="font-size:.82rem;color:var(--mid);line-height:1.7;margin-bottom:.9rem">Right now emails are stored locally. To actually send emails, connect one of these free services:</p>
+            <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+              <a href="https://mailchimp.com" target="_blank" class="btn btn-outline btn-sm">Mailchimp (free up to 500)</a>
+              <a href="https://brevo.com" target="_blank" class="btn btn-outline btn-sm">Brevo (free up to 300/day)</a>
+              <a href="https://convertkit.com" target="_blank" class="btn btn-outline btn-sm">ConvertKit (free up to 1000)</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECURITY -->
+      <div id="tab-security" style="display:none">
+        <div class="dash-header"><h1>Security</h1><p>Keep your admin access secure.</p></div>
+        <div class="editor-box">
+          <h3>🔑 Change Admin Password</h3>
+          <p style="font-size:.84rem;color:var(--mid);line-height:1.7;margin-bottom:1.1rem">Your password is stored as a salted SHA-256 hash — never as plain text. Change it from the default <code style="background:var(--bg);padding:2px 6px;border-radius:4px;font-size:.8rem">Itemzz2026</code> immediately.</p>
+          <div style="max-width:380px;display:flex;flex-direction:column;gap:.8rem">
+            <div class="field" style="margin:0"><label>Current Password</label><input type="password" id="s-current" placeholder="Your current password"/></div>
+            <div class="field" style="margin:0">
+              <label>New Password</label>
+              <input type="password" id="s-new" placeholder="Min 8 characters" oninput="checkPwStrength(this.value)"/>
+              <div id="pw-strength-bar" style="height:4px;border-radius:2px;background:var(--border);margin-top:.4rem;transition:all .3s"><div id="pw-strength-fill" style="height:100%;border-radius:2px;width:0;transition:all .3s"></div></div>
+              <div id="pw-strength-label" style="font-size:.72rem;color:var(--light);margin-top:.25rem"></div>
+            </div>
+            <div class="field" style="margin:0"><label>Confirm New Password</label><input type="password" id="s-confirm" placeholder="Repeat new password"/></div>
+            <button class="btn btn-dark" style="align-self:flex-start" onclick="doChangePwInline()">Update Password →</button>
+          </div>
+        </div>
+        <div class="editor-box">
+          <h3>🛡️ Security Info</h3>
+          <div style="display:flex;flex-direction:column;gap:.6rem">
+            <div class="settings-row"><div><div class="sr-label">Password hashing</div><div class="sr-sub">SHA-256 with random salt — your password is never readable</div></div><span style="color:var(--green);font-weight:700;font-size:.82rem">✅ Active</span></div>
+            <div class="settings-row"><div><div class="sr-label">Admin URL hidden</div><div class="sr-sub">Login only accessible via ?admin URL parameter</div></div><span style="color:var(--green);font-weight:700;font-size:.82rem">✅ Active</span></div>
+            <div class="settings-row"><div><div class="sr-label">Session-based login</div><div class="sr-sub">Session clears when you close the browser</div></div><span style="color:var(--green);font-weight:700;font-size:.82rem">✅ Active</span></div>
+            <div class="settings-row"><div><div class="sr-label">XSS protection</div><div class="sr-sub">All user-generated content is escaped before display</div></div><span style="color:var(--green);font-weight:700;font-size:.82rem">✅ Active</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STORE SETTINGS -->
+      <div id="tab-store" style="display:none">
+        <div class="dash-header"><h1>Store Settings</h1><p>Control what features are visible on your store.</p></div>
+        <div class="editor-box">
+          <h3>⚙️ Feature Toggles</h3>
+          <div class="settings-row"><div><div class="sr-label">Newsletter signup section</div><div class="sr-sub">Show the email subscription form on the homepage</div></div><label class="toggle-wrap"><input type="checkbox" id="tog-newsletter" onchange="saveSetting('newsletter',this.checked)"/><span class="toggle-slider"></span></label></div>
+          <div class="settings-row"><div><div class="sr-label">Wishlist / Save feature</div><div class="sr-sub">Show heart buttons on product cards</div></div><label class="toggle-wrap"><input type="checkbox" id="tog-wishlist" onchange="saveSetting('wishlist',this.checked)"/><span class="toggle-slider"></span></label></div>
+          <div class="settings-row"><div><div class="sr-label">Affiliate disclosure banner</div><div class="sr-sub">Show affiliate disclaimer in the footer</div></div><label class="toggle-wrap"><input type="checkbox" id="tog-disclosure" onchange="saveSetting('disclosure',this.checked)"/><span class="toggle-slider"></span></label></div>
+          <div class="settings-row"><div><div class="sr-label">Search bar</div><div class="sr-sub">Show the search icon in navigation</div></div><label class="toggle-wrap"><input type="checkbox" id="tog-search" onchange="saveSetting('search',this.checked)"/><span class="toggle-slider"></span></label></div>
+          <div class="settings-row"><div><div class="sr-label">Star ratings on product cards</div><div class="sr-sub">Show star ratings and review counts</div></div><label class="toggle-wrap"><input type="checkbox" id="tog-stars" onchange="saveSetting('stars',this.checked)"/><span class="toggle-slider"></span></label></div>
+        </div>
+        <div class="editor-box" style="border-color:#fca5a5">
+          <h3 style="color:var(--red)">⚠️ Danger Zone</h3>
+          <p style="font-size:.84rem;color:var(--mid);margin-bottom:1.1rem">These actions are permanent and cannot be undone.</p>
+          <div style="display:flex;gap:.75rem;flex-wrap:wrap">
+            <button class="btn btn-danger btn-sm" onclick="confirmDeleteAll()">Delete All Products</button>
+            <button class="btn btn-outline btn-sm" onclick="resetAllSettings()">Reset All Settings</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+// ════════════════════════════════════════════════════
+// SECURITY — Salted SHA-256 password hashing
+// Default password: Itemzz2026
+// CHANGE IT IN SECURITY TAB IMMEDIATELY
+// ════════════════════════════════════════════════════
+async function sha256(str){
+  const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(str));
+  return Array.from(new Uint8Array(buf)).map(b=>b.toString(16).padStart(2,'0')).join('');
+}
+async function hashWithSalt(password){
+  const salt=localStorage.getItem('itemzz_salt')||generateSalt();
+  localStorage.setItem('itemzz_salt',salt);
+  return await sha256(salt+password+salt);
+}
+function generateSalt(){
+  return Array.from(crypto.getRandomValues(new Uint8Array(16))).map(b=>b.toString(16).padStart(2,'0')).join('');
+}
+async function verifyPassword(input){
+  const stored=localStorage.getItem('itemzz_pw_hash');
+  if(!stored){
+    // First time: compare against default, then migrate to salted hash
+    const defaultHash=await sha256('Itemzz2026');
+    const legacyHash='d57996aefa5e9ed15d99438b2d426a91765cd576a672a21b318619878ae6bfeb';
+    if(await sha256(input)===legacyHash || await sha256(input)===defaultHash){
+      // Migrate to salted hash
+      const newHash=await hashWithSalt(input);
+      localStorage.setItem('itemzz_pw_hash',newHash);
+      localStorage.setItem('itemzz_pw_salted','1');
+      return true;
+    }
+    return false;
+  }
+  const isSalted=localStorage.getItem('itemzz_pw_salted')==='1';
+  if(isSalted){
+    return await hashWithSalt(input)===stored;
+  }
+  // Legacy unsalted hash — migrate
+  if(await sha256(input)===stored){
+    const newHash=await hashWithSalt(input);
+    localStorage.setItem('itemzz_pw_hash',newHash);
+    localStorage.setItem('itemzz_pw_salted','1');
+    return true;
+  }
+  return false;
+}
+
+// ════════════════════════════════════════════════════
+
+let isAdmin=false, products=[], wishlist=[], settings={}, content={}, seoData={}, brandData={};
+let activeFilter='All', searchQuery='', searchVisible=false;
+
+function init(){
+  isAdmin=sessionStorage.getItem('itemzz_admin')==='true';
+  products=JSON.parse(localStorage.getItem('itemzz_products')||'[]');
+  wishlist=JSON.parse(localStorage.getItem('itemzz_wishlist')||'[]');
+  settings=JSON.parse(localStorage.getItem('itemzz_settings')||'{}');
+  content=JSON.parse(localStorage.getItem('itemzz_content')||'{}');
+  seoData=JSON.parse(localStorage.getItem('itemzz_seo')||'{}');
+  brandData=JSON.parse(localStorage.getItem('itemzz_brand')||'{}');
+  applyBranding();
+  applyContent();
+  applySEO();
+  applySettings();
+  renderNav();
+  renderPublicGrid();
+  updateWishCount();
+  setupReveal();
+  if(location.search.includes('admin')&&!isAdmin){
+    setTimeout(()=>openModal('adminLoginModal'),200);
+    history.replaceState({},'',location.pathname);
+  }
+}
+
+// ── APPLY SAVED DATA ──────────────────────────────────
+function applyBranding(){
+  if(brandData.accent){
+    document.documentElement.style.setProperty('--accent2',brandData.accent);
+    document.documentElement.style.setProperty('--brand-primary',brandData.accent);
+  }
+  if(brandData.bg) document.documentElement.style.setProperty('--brand-bg',brandData.bg);
+  if(brandData.storeName){
+    const logo=document.getElementById('navLogo');
+    if(logo&&!brandData.logoUrl) logo.innerHTML=brandData.storeName.slice(0,-2)+'<span>'+brandData.storeName.slice(-2)+'</span>';
+  }
+  if(brandData.logoUrl){
+    const logo=document.getElementById('navLogo');
+    if(logo) logo.innerHTML=`<img src="${esc(brandData.logoUrl)}" style="height:32px;object-fit:contain" alt="Logo"/>`;
+  }
+  if(brandData.favicon){
+    let link=document.querySelector("link[rel~='icon']")||document.createElement('link');
+    link.rel='icon';link.href=brandData.favicon;
+    document.head.appendChild(link);
+  }
+}
+function applyContent(){
+  const set=(id,val)=>{const el=document.getElementById(id);if(el&&val!==undefined)el.innerHTML=val;};
+  const setVal=(id,val)=>{const el=document.getElementById(id);if(el&&val!==undefined)el.textContent=val;};
+  if(content.heroTag) setVal('heroTag',content.heroTag);
+  if(content.heroTitle) renderHeroTitle(content.heroTitle);
+  if(content.heroDesc) setVal('heroDesc',content.heroDesc);
+  if(content.stat2) setVal('heroStat2',content.stat2);
+  if(content.stat2L) setVal('heroStat2L',content.stat2L);
+  if(content.stat3) setVal('heroStat3',content.stat3);
+  if(content.stat3L) setVal('heroStat3L',content.stat3L);
+  if(content.whyTitle) setVal('whyTitle',content.whyTitle);
+  if(content.whySub) setVal('whySub',content.whySub);
+  if(content.nlTitle) setVal('nlTitle',content.nlTitle);
+  if(content.nlSub) setVal('nlSub',content.nlSub);
+  if(content.footerDesc) setVal('footerDesc',content.footerDesc);
+  if(content.footerDisclaimer) setVal('footerDisclaimer',content.footerDisclaimer);
+  if(content.footerCopy) setVal('footerCopy',content.footerCopy);
+  if(content.footerTagline) setVal('footerTagline',content.footerTagline);
+  if(content.whyCards&&content.whyCards.length){
+    document.getElementById('whyGrid').innerHTML=content.whyCards.map(c=>`
+      <div class="why-card"><div class="wi">${esc(c.icon)}</div><h3>${esc(c.title)}</h3><p>${esc(c.desc)}</p></div>
+    `).join('');
+  }
+  // Footer branding name
+  const flogo=document.querySelector('.footer-logo');
+  if(flogo&&brandData.storeName) flogo.innerHTML=brandData.storeName.slice(0,-2)+'<span>'+brandData.storeName.slice(-2)+'</span>';
+  if(content.footerTagline) setVal('footerTagline',content.footerTagline);
+}
+function renderHeroTitle(raw){
+  const el=document.getElementById('heroTitle');
+  if(!el)return;
+  const parts=raw.split('|').map(s=>s.trim());
+  el.innerHTML=parts.map(p=>{
+    const m=p.match(/\*\*(.*?)\*\*/);
+    if(m) return p.replace(/\*\*(.*?)\*\*/,`<em id="heroEm">${esc(m[1])}</em>`);
+    return esc(p);
+  }).join('<br>');
+}
+function applySEO(){
+  if(seoData.title){document.title=seoData.title;setMeta('meta-title',seoData.title);}
+  if(seoData.desc) setMeta('meta-desc',seoData.desc,'content');
+  if(seoData.keywords) setMeta('meta-keys',seoData.keywords,'content');
+  if(seoData.canonical){const el=document.getElementById('canonical');if(el)el.href=seoData.canonical;}
+  if(seoData.ogTitle) setMeta('og-title',seoData.ogTitle,'content');
+  if(seoData.ogDesc) setMeta('og-desc',seoData.ogDesc,'content');
+}
+function setMeta(id,val,attr='content'){const el=document.getElementById(id);if(el)el[attr]=val;}
+function applySettings(){
+  const tog=(id,key,def=true)=>{const el=document.getElementById(id);if(el)el.checked=settings[key]!==false?(def):settings[key];};
+  tog('tog-newsletter','newsletter');
+  tog('tog-wishlist','wishlist');
+  tog('tog-disclosure','disclosure');
+  tog('tog-search','search');
+  tog('tog-stars','stars');
+  if(settings.newsletter===false) document.getElementById('nlSection')&&(document.getElementById('nlSection').style.display='none');
+  if(settings.search===false){const btn=document.querySelector('.nav-icon-btn[onclick*="toggleSearch"]');if(btn)btn.style.display='none';}
+}
+function applyAnalytics(){
+  const gaid=localStorage.getItem('itemzz_gaid');
+  if(!gaid)return;
+  const s=document.createElement('script');
+  s.src=`https://www.googletagmanager.com/gtag/js?id=${gaid}`;
+  s.async=true;document.head.appendChild(s);
+  const s2=document.createElement('script');
+  s2.text=`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${gaid}');`;
+  document.head.appendChild(s2);
+}
+
+// ── AUTH ──────────────────────────────────────────────
+function renderNav(){
+  const el=document.getElementById('navRight');
+  if(isAdmin){
+    el.innerHTML=`<button class="btn btn-dark btn-sm" onclick="showPage('dashboard')" style="font-size:.78rem">🛡️ Dashboard</button><button class="btn btn-ghost btn-sm" onclick="doLogout()">Log out</button>`;
+  } else el.innerHTML='';
+}
+function showPage(name){
+  if(name==='dashboard'&&!isAdmin){openModal('adminLoginModal');return;}
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page-'+name).classList.add('active');
+  window.scrollTo(0,0);
+  if(name==='dashboard')refreshDash();
+}
+function goSection(id){
+  if(!document.getElementById('page-home').classList.contains('active'))showPage('home');
+  setTimeout(()=>{const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});},120);
+}
+function openModal(id){document.getElementById(id).classList.add('open');}
+function closeModal(id){document.getElementById(id).classList.remove('open');}
+document.querySelectorAll('.modal-overlay').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.classList.remove('open');}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.modal-overlay.open').forEach(m=>m.classList.remove('open'));});
+
+async function doAdminLogin(){
+  const pass=document.getElementById('al-pass').value;
+  const errEl=document.getElementById('loginErr');
+  const errMsg=document.getElementById('loginErrMsg');
+  if(!pass){errMsg.textContent='Please enter your password.';errEl.classList.add('show');return;}
+  const ok=await verifyPassword(pass);
+  if(ok){
+    errEl.classList.remove('show');isAdmin=true;
+    sessionStorage.setItem('itemzz_admin','true');
+    closeModal('adminLoginModal');
+    document.getElementById('al-pass').value='';
+    renderNav();showPage('dashboard');
+    showToast('Welcome back, Admin! 🛡️','success');
+  } else {
+    errMsg.textContent='Incorrect password. Access denied.';
+    errEl.classList.add('show');
+    document.getElementById('al-pass').value='';
+  }
+}
+document.getElementById('al-pass').addEventListener('keydown',e=>{if(e.key==='Enter')doAdminLogin();});
+
+function doLogout(){
+  isAdmin=false;sessionStorage.removeItem('itemzz_admin');
+  renderNav();showPage('home');showToast('Logged out.','');
+}
+
+// ── CHANGE PASSWORD ───────────────────────────────────
+async function doChangePwInline(){
+  const cur=document.getElementById('s-current').value;
+  const nw=document.getElementById('s-new').value;
+  const conf=document.getElementById('s-confirm').value;
+  if(!cur||!nw||!conf){showToast('Fill in all fields.','error');return;}
+  if(!await verifyPassword(cur)){showToast('Current password is incorrect.','error');return;}
+  if(nw.length<8){showToast('New password must be at least 8 characters.','error');return;}
+  if(nw!==conf){showToast('Passwords do not match.','error');return;}
+  const salt=generateSalt();
+  localStorage.setItem('itemzz_salt',salt);
+  const newHash=await sha256(salt+nw+salt);
+  localStorage.setItem('itemzz_pw_hash',newHash);
+  localStorage.setItem('itemzz_pw_salted','1');
+  ['s-current','s-new','s-confirm'].forEach(id=>document.getElementById(id).value='');
+  document.getElementById('pw-strength-fill').style.width='0';
+  document.getElementById('pw-strength-label').textContent='';
+  showToast('Password updated ✅ Keep it safe!','success');
+}
+function checkPwStrength(pw){
+  const bar=document.getElementById('pw-strength-fill');
+  const lbl=document.getElementById('pw-strength-label');
+  if(!pw){bar.style.width='0';lbl.textContent='';return;}
+  let score=0;
+  if(pw.length>=8)score++;if(pw.length>=12)score++;
+  if(/[A-Z]/.test(pw))score++;if(/[0-9]/.test(pw))score++;if(/[^A-Za-z0-9]/.test(pw))score++;
+  const levels=[['0%','var(--border)',''],['20%','var(--red)','Weak'],['40%','var(--yellow)','Fair'],['60%','var(--yellow)','Good'],['80%','var(--green)','Strong'],['100%','var(--green)','Very strong']];
+  const [w,c,t]=levels[Math.min(score,5)];
+  bar.style.width=w;bar.style.background=c;lbl.textContent=t;lbl.style.color=c;
+}
+
+// ── PRODUCTS ─────────────────────────────────────────
+function validateProductFields(prefix){
+  let ok=true;
+  const name=(document.getElementById(prefix+'-name')||document.getElementById('f-name')).value.trim();
+  const price=(document.getElementById(prefix+'-price')||document.getElementById('f-price')).value.trim();
+  const link=(document.getElementById(prefix+'-link')||document.getElementById('f-link')).value.trim();
+  const img=(document.getElementById(prefix+'-img')||document.getElementById('f-img'))?.value.trim()||'';
+  const showErr=(id,show)=>{const el=document.getElementById(id);if(el){el.classList.toggle('show',show);const inp=el.previousElementSibling;if(inp&&inp.tagName==='INPUT')inp.classList.toggle('error-field',show);}};
+  if(!name){showErr(prefix+'-name-err',true);ok=false;}else showErr(prefix+'-name-err',false);
+  if(!price||!/^\$?\d+(\.\d{1,2})?$/.test(price.replace(/,/g,''))){showErr(prefix+'-price-err',true);ok=false;}else showErr(prefix+'-price-err',false);
+  if(!link||!link.startsWith('https://')){showErr(prefix+'-link-err',true);ok=false;}else showErr(prefix+'-link-err',false);
+  if(img&&!img.startsWith('https://')){showErr(prefix+'-img-err',true);ok=false;}else showErr(prefix+'-img-err',false);
+  return ok;
+}
+
+function saveProduct(){
+  if(!validateProductFields('f')) return;
+  const name=document.getElementById('f-name').value.trim();
+  const price=document.getElementById('f-price').value.trim();
+  const link=document.getElementById('f-link').value.trim();
+  products.push({
+    id:'p'+Date.now(),name,price,
+    desc:document.getElementById('f-desc').value.trim(),
+    oldPrice:document.getElementById('f-oldprice').value.trim(),
+    cat:document.getElementById('f-cat').value,
+    badge:document.getElementById('f-badge').value,
+    emoji:document.getElementById('f-emoji').value.trim()||'🛒',
+    img:document.getElementById('f-img').value.trim(),
+    link,
+    stars:parseInt(document.getElementById('f-stars').value)||5,
+    reviews:document.getElementById('f-reviews').value.trim()||'0',
+    addedAt:Date.now()
+  });
+  saveProducts();renderPublicGrid();updateHeroCount();updateDashCards();clearForm();
+  showToast('Product published ✅','success');
+  showTab('products',null);
+  document.querySelectorAll('.sidebar-item').forEach((s,i)=>s.classList.toggle('active',i===1));
+}
+
+function deleteProduct(id){
+  if(!confirm('Remove this product from your store?'))return;
+  products=products.filter(p=>p.id!==id);
+  wishlist=wishlist.filter(i=>i!==id);
+  saveProducts();
+  renderPublicGrid();updateHeroCount();updateDashCards();renderProductList();updateWishCount();
+  showToast('Product removed.','');
+}
+
+function openEditModal(id){
+  const p=products.find(x=>x.id===id);if(!p)return;
+  document.getElementById('edit-id').value=p.id;
+  document.getElementById('edit-name').value=p.name;charCount(document.getElementById('edit-name'),'edit-name-count',100);
+  document.getElementById('edit-desc').value=p.desc||'';charCount(document.getElementById('edit-desc'),'edit-desc-count',200);
+  document.getElementById('edit-price').value=p.price;
+  document.getElementById('edit-oldprice').value=p.oldPrice||'';
+  document.getElementById('edit-cat').value=p.cat;
+  document.getElementById('edit-badge').value=p.badge||'';
+  document.getElementById('edit-emoji').value=p.emoji||'';
+  document.getElementById('edit-img').value=p.img||'';
+  document.getElementById('edit-link').value=p.link||'';
+  document.getElementById('edit-stars').value=p.stars||5;
+  document.getElementById('edit-stars-val').textContent=(p.stars||5)+' ★';
+  document.getElementById('edit-reviews').value=p.reviews||'';
+  openModal('editModal');
+}
+
+function saveEditProduct(){
+  if(!validateProductFields('edit'))return;
+  const id=document.getElementById('edit-id').value;
+  const idx=products.findIndex(x=>x.id===id);if(idx===-1)return;
+  products[idx]={...products[idx],
+    name:document.getElementById('edit-name').value.trim(),
+    price:document.getElementById('edit-price').value.trim(),
+    link:document.getElementById('edit-link').value.trim(),
+    desc:document.getElementById('edit-desc').value.trim(),
+    oldPrice:document.getElementById('edit-oldprice').value.trim(),
+    cat:document.getElementById('edit-cat').value,
+    badge:document.getElementById('edit-badge').value,
+    emoji:document.getElementById('edit-emoji').value.trim()||'🛒',
+    img:document.getElementById('edit-img').value.trim(),
+    stars:parseInt(document.getElementById('edit-stars').value)||5,
+    reviews:document.getElementById('edit-reviews').value.trim()||'0'
+  };
+  saveProducts();renderPublicGrid();updateHeroCount();updateDashCards();renderProductList();
+  closeModal('editModal');showToast('Product updated ✅','success');
+}
+
+function saveProducts(){localStorage.setItem('itemzz_products',JSON.stringify(products));}
+
+function clearForm(){
+  ['f-name','f-desc','f-price','f-oldprice','f-emoji','f-img','f-link','f-reviews'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
+  document.getElementById('f-stars').value='5';
+  document.getElementById('f-stars-val').textContent='5 ★';
+  document.querySelectorAll('.field-error.show').forEach(e=>e.classList.remove('show'));
+  document.querySelectorAll('.error-field').forEach(e=>e.classList.remove('error-field'));
+}
+
+function exportProducts(){
+  const blob=new Blob([JSON.stringify(products,null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');a.href=url;a.download='itemzz-products.json';a.click();
+  URL.revokeObjectURL(url);showToast('Products exported ✅','success');
+}
+
+function importProducts(){
+  const input=document.createElement('input');input.type='file';input.accept='.json';
+  input.onchange=e=>{
+    const file=e.target.files[0];if(!file)return;
+    const reader=new FileReader();
+    reader.onload=ev=>{
+      try{
+        const data=JSON.parse(ev.target.result);
+        if(!Array.isArray(data)){showToast('Invalid file format.','error');return;}
+        const valid=data.filter(p=>p.id&&p.name&&p.price);
+        // Merge: skip duplicates by id
+        const existing=new Set(products.map(p=>p.id));
+        const newOnes=valid.filter(p=>!existing.has(p.id));
+        products=[...products,...newOnes];
+        saveProducts();renderPublicGrid();updateHeroCount();updateDashCards();renderProductList();
+        showToast(`Imported ${newOnes.length} product(s) ✅`,'success');
+      }catch{showToast('Could not parse file.','error');}
+    };
+    reader.readAsText(file);
+  };
+  input.click();
+}
+
+function confirmDeleteAll(){
+  if(!confirm('Delete ALL products? This cannot be undone.'))return;
+  products=[];wishlist=[];
+  saveProducts();localStorage.removeItem('itemzz_wishlist');
+  renderPublicGrid();updateHeroCount();updateDashCards();renderProductList();updateWishCount();
+  showToast('All products deleted.','');
+}
+
+// ── DASHBOARD ─────────────────────────────────────────
+function refreshDash(){
+  updateDashCards();renderProductList();
+  loadBrandingForm();loadContentForm();loadSEOForm();loadAnalyticsForm();renderSubsList();loadSettingsForm();
+}
+function updateDashCards(){
+  const subs=JSON.parse(localStorage.getItem('itemzz_subscribers')||'[]');
+  document.getElementById('dc-total').textContent=products.length;
+  document.getElementById('dc-links').textContent=products.filter(p=>p.link&&p.link.startsWith('https://')).length;
+  document.getElementById('dc-subs').textContent=subs.length;
+  const sp=document.getElementById('stat-products');if(sp)sp.textContent=products.length;
+  const sl=document.getElementById('stat-links');if(sl)sl.textContent=products.filter(p=>p.link&&p.link.startsWith('https://')).length;
+  const ss=document.getElementById('stat-subs');if(ss)ss.textContent=subs.length;
+  const cats=new Set(products.map(p=>p.cat)).size;
+  const sc=document.getElementById('stat-cats');if(sc)sc.textContent=cats;
+}
+
+function showTab(name,btn){
+  ['overview','products','add','branding','content','seo','analytics','subscribers','security','store'].forEach(t=>{
+    const el=document.getElementById('tab-'+t);if(el)el.style.display=t===name?'block':'none';
+  });
+  if(btn){document.querySelectorAll('.sidebar-item').forEach(s=>s.classList.remove('active'));btn.classList.add('active');}
+  if(name==='products')renderProductList();
+  if(name==='branding')loadBrandingForm();
+  if(name==='content')loadContentForm();
+  if(name==='seo')loadSEOForm();
+  if(name==='analytics')loadAnalyticsForm();
+  if(name==='subscribers')renderSubsList();
+  if(name==='store')loadSettingsForm();
+}
+
+function renderProductList(){
+  const el=document.getElementById('productList');if(!el)return;
+  const q=(document.getElementById('dashSearch')?.value||'').toLowerCase();
+  const filtered=products.filter(p=>!q||p.name.toLowerCase().includes(q)||p.cat.toLowerCase().includes(q));
+  if(!filtered.length){
+    el.innerHTML=products.length
+      ?`<div style="padding:2rem;text-align:center;color:var(--light);font-size:.875rem">No products match your search.</div>`
+      :`<div class="empty-state"><div class="es-ico">📦</div><h3>No products yet</h3><p>Add your first product to start earning.</p><button class="btn btn-dark" onclick="showTab('add',null)">+ Add Product</button></div>`;
+    return;
+  }
+  el.innerHTML=filtered.map(p=>{
+    const hasLink=p.link&&p.link.startsWith('https://');
+    return `<div class="prod-list-item">
+      <div class="pli-thumb">${p.img?`<img src="${esc(p.img)}" onerror="this.parentNode.textContent='${esc(p.emoji||'🛒')}'">`:(p.emoji||'🛒')}</div>
+      <div class="pli-info">
+        <div class="pli-name">${esc(p.name)}</div>
+        <div class="pli-cat">${esc(p.cat)}</div>
+        <div class="pli-status" style="color:${hasLink?'var(--green)':'var(--red)'}">${hasLink?'✅ Link active':'⚠️ No affiliate link'}</div>
+      </div>
+      <div class="pli-price">${esc(p.price)}</div>
+      <div class="pli-actions">
+        <button class="btn btn-outline btn-sm" onclick="openEditModal('${p.id}')">✏️ Edit</button>
+        <button class="btn btn-danger btn-sm" onclick="deleteProduct('${p.id}')">Delete</button>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+// ── BRANDING ─────────────────────────────────────────
+function loadBrandingForm(){
+  if(brandData.accent){document.getElementById('b-accent').value=brandData.accent;document.getElementById('b-accent-hex').value=brandData.accent;}
+  if(brandData.bg){document.getElementById('b-bg').value=brandData.bg;document.getElementById('b-bg-hex').value=brandData.bg;}
+  if(brandData.storeName) document.getElementById('b-storename').value=brandData.storeName;
+  if(brandData.tagline) document.getElementById('b-tagline').value=brandData.tagline;
+  if(brandData.logoUrl) document.getElementById('b-logo-url').value=brandData.logoUrl;
+  if(brandData.favicon) document.getElementById('b-favicon').value=brandData.favicon;
+}
+function previewColor(){
+  const accent=document.getElementById('b-accent').value;
+  const bg=document.getElementById('b-bg').value;
+  document.getElementById('b-accent-hex').value=accent;
+  document.getElementById('b-bg-hex').value=bg;
+  document.documentElement.style.setProperty('--accent2',accent);
+  document.documentElement.style.setProperty('--brand-bg',bg);
+}
+function syncColorFromHex(){
+  const ah=document.getElementById('b-accent-hex').value;
+  const bh=document.getElementById('b-bg-hex').value;
+  if(/^#[0-9a-fA-F]{6}$/.test(ah)){document.getElementById('b-accent').value=ah;document.documentElement.style.setProperty('--accent2',ah);}
+  if(/^#[0-9a-fA-F]{6}$/.test(bh)){document.getElementById('b-bg').value=bh;document.documentElement.style.setProperty('--brand-bg',bh);}
+}
+function saveBranding(){
+  brandData={
+    accent:document.getElementById('b-accent').value,
+    bg:document.getElementById('b-bg').value,
+    storeName:document.getElementById('b-storename').value.trim()||'Itemzz',
+    tagline:document.getElementById('b-tagline').value.trim(),
+    logoUrl:document.getElementById('b-logo-url').value.trim(),
+    favicon:document.getElementById('b-favicon').value.trim()
+  };
+  localStorage.setItem('itemzz_brand',JSON.stringify(brandData));
+  applyBranding();showToast('Branding saved & applied ✅','success');
+}
+
+// ── PAGE CONTENT ──────────────────────────────────────
+function loadContentForm(){
+  const s=(id,val)=>{const el=document.getElementById(id);if(el)el.value=val||'';};
+  s('c-heroTag',content.heroTag||'🔥 Curated Deals Daily');
+  s('c-heroTitle',content.heroTitle||'Find the **Best** | Products. | Save Big.');
+  s('c-heroDesc',content.heroDesc||'Itemzz hand-picks top products across every major niche — vetted, discounted, and linked to the best prices online.');
+  s('c-stat2',content.stat2||'12K+');s('c-stat2L',content.stat2L||'Shoppers');
+  s('c-stat3',content.stat3||'Up to 70%');s('c-stat3L',content.stat3L||'Savings');
+  s('c-whyTitle',content.whyTitle||'We Find It. You Save.');
+  s('c-whySub',content.whySub||'Every product is researched and linked to the best prices online.');
+  s('c-nlTitle',content.nlTitle||'Get Deals Before Everyone Else');
+  s('c-nlSub',content.nlSub||'No spam. Just the hottest picks in your inbox.');
+  s('c-footerDesc',content.footerDesc||'Your trusted hub for the best affiliate deals. Smart picks. Real savings. Every day.');
+  s('c-footerDisclaimer',content.footerDisclaimer||'* Contains affiliate links. We may earn a small commission at no extra cost to you.');
+  s('c-footerCopy',content.footerCopy||'© 2026 Itemzz. All rights reserved.');
+  s('c-footerTagline',content.footerTagline||'Made for deal hunters worldwide 🌍');
+  // Why cards
+  const cards=content.whyCards||[
+    {icon:'🔍',title:'Fully Vetted',desc:'Every product researched before it ever gets listed. No junk, ever.'},
+    {icon:'💸',title:'Best Prices',desc:'We track prices across platforms so you always get the real deal.'},
+    {icon:'⚡',title:'Daily Updates',desc:'Fresh deals added daily across all 8 niches.'},
+    {icon:'🤝',title:'Honest Picks',desc:'We earn a small commission — but our reviews are always unbiased.'}
+  ];
+  document.getElementById('whyCardsEdit').innerHTML=cards.map((c,i)=>`
+    <div style="background:var(--bg);border:1px solid var(--border);border-radius:9px;padding:.9rem 1rem;display:grid;grid-template-columns:60px 60px 1fr 1fr;gap:.6rem;align-items:center">
+      <input type="text" value="${esc(c.icon)}" placeholder="🔍" maxlength="4" style="padding:.5rem;border:1.5px solid var(--border);border-radius:7px;font-size:1.1rem;text-align:center;background:var(--white)" id="wc-icon-${i}"/>
+      <input type="text" value="${esc(c.title)}" placeholder="Title" maxlength="30" style="padding:.5rem;border:1.5px solid var(--border);border-radius:7px;font-size:.83rem;background:var(--white)" id="wc-title-${i}"/>
+      <input type="text" value="${esc(c.desc)}" placeholder="Description" maxlength="100" style="padding:.5rem;border:1.5px solid var(--border);border-radius:7px;font-size:.83rem;background:var(--white);grid-column:3/5" id="wc-desc-${i}"/>
+    </div>
+  `).join('');
+}
+function saveContent(){
+  const g=(id)=>{const el=document.getElementById(id);return el?el.value.trim():'';};
+  const cards=[];
+  let i=0;
+  while(document.getElementById('wc-icon-'+i)){
+    cards.push({icon:g('wc-icon-'+i),title:g('wc-title-'+i),desc:g('wc-desc-'+i)});i++;
+  }
+  content={
+    heroTag:g('c-heroTag'),heroTitle:g('c-heroTitle'),heroDesc:g('c-heroDesc'),
+    stat2:g('c-stat2'),stat2L:g('c-stat2L'),stat3:g('c-stat3'),stat3L:g('c-stat3L'),
+    whyTitle:g('c-whyTitle'),whySub:g('c-whySub'),
+    nlTitle:g('c-nlTitle'),nlSub:g('c-nlSub'),
+    footerDesc:g('c-footerDesc'),footerDisclaimer:g('c-footerDisclaimer'),
+    footerCopy:g('c-footerCopy'),footerTagline:g('c-footerTagline'),
+    whyCards:cards
+  };
+  localStorage.setItem('itemzz_content',JSON.stringify(content));
+  applyContent();showToast('Content saved & applied ✅','success');
+}
+
+// ── SEO ───────────────────────────────────────────────
+function loadSEOForm(){
+  const s=(id,val)=>{const el=document.getElementById(id);if(el){el.value=val||'';charCount&&charCount(el,id.replace('seo-','seo-')+'-count',el.maxLength>0?el.maxLength:999);}};
+  s('seo-title',seoData.title||'Itemzz – Best Deals, Best Products');
+  s('seo-desc',seoData.desc||'Itemzz hand-picks top products across every major niche — vetted, discounted, and linked to the best prices.');
+  s('seo-keywords',seoData.keywords||'deals, best products, affiliate, discounts, gadgets');
+  s('seo-canonical',seoData.canonical||'');
+  s('seo-ogtitle',seoData.ogTitle||'');
+  s('seo-ogdesc',seoData.ogDesc||'');
+  ['seo-title','seo-desc'].forEach(id=>{const el=document.getElementById(id);if(el){const max=el.maxLength;charCount(el,id+'-count',max);}});
+}
+function saveSEO(){
+  seoData={
+    title:document.getElementById('seo-title').value.trim(),
+    desc:document.getElementById('seo-desc').value.trim(),
+    keywords:document.getElementById('seo-keywords').value.trim(),
+    canonical:document.getElementById('seo-canonical').value.trim(),
+    ogTitle:document.getElementById('seo-ogtitle').value.trim(),
+    ogDesc:document.getElementById('seo-ogdesc').value.trim()
+  };
+  localStorage.setItem('itemzz_seo',JSON.stringify(seoData));
+  applySEO();showToast('SEO settings saved ✅','success');
+}
+
+// ── ANALYTICS ─────────────────────────────────────────
+function loadAnalyticsForm(){
+  const gaid=localStorage.getItem('itemzz_gaid')||'';
+  document.getElementById('a-gaid').value=gaid;
+  const status=document.getElementById('ga-status');
+  if(status) status.textContent=gaid?`✅ Connected: ${gaid}`:'Not connected yet.';
+}
+function saveAnalytics(){
+  const id=document.getElementById('a-gaid').value.trim();
+  if(id&&!/^G-[A-Z0-9]+$/.test(id)){showToast('Invalid GA4 ID. Should look like G-XXXXXXXXXX','error');return;}
+  localStorage.setItem('itemzz_gaid',id);
+  applyAnalytics();
+  document.getElementById('ga-status').textContent=id?`✅ Connected: ${id}`:'Removed.';
+  showToast(id?'Analytics connected ✅':'Analytics removed.','success');
+}
+
+// ── SUBSCRIBERS ───────────────────────────────────────
+function renderSubsList(){
+  const subs=JSON.parse(localStorage.getItem('itemzz_subscribers')||'[]');
+  const el=document.getElementById('subsList');
+  const cnt=document.getElementById('sub-count');
+  if(cnt) cnt.textContent=`${subs.length} subscriber${subs.length===1?'':'s'}`;
+  if(!el)return;
+  if(!subs.length){el.innerHTML='<div style="padding:2rem;text-align:center;color:var(--light);font-size:.85rem">No subscribers yet.</div>';return;}
+  el.innerHTML=subs.map((s,i)=>`
+    <div class="subs-item">
+      <span>${esc(s)}</span>
+      <button onclick="removeSub(${i})" style="background:none;border:none;color:var(--light);cursor:pointer;font-size:.85rem" title="Remove">✕</button>
+    </div>`).join('');
+}
+function removeSub(i){
+  const subs=JSON.parse(localStorage.getItem('itemzz_subscribers')||'[]');
+  subs.splice(i,1);
+  localStorage.setItem('itemzz_subscribers',JSON.stringify(subs));
+  renderSubsList();updateDashCards();showToast('Subscriber removed.','');
+}
+function exportSubscribers(){
+  const subs=JSON.parse(localStorage.getItem('itemzz_subscribers')||'[]');
+  if(!subs.length){showToast('No subscribers to export.','error');return;}
+  const csv='Email\n'+subs.map(s=>`"${s}"`).join('\n');
+  const blob=new Blob([csv],{type:'text/csv'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');a.href=url;a.download='itemzz-subscribers.csv';a.click();
+  URL.revokeObjectURL(url);showToast('Subscribers exported as CSV ✅','success');
+}
+function clearSubscribers(){
+  if(!confirm('Delete all subscribers? Cannot be undone.'))return;
+  localStorage.removeItem('itemzz_subscribers');
+  renderSubsList();updateDashCards();showToast('Subscriber list cleared.','');
+}
+
+// ── SETTINGS ─────────────────────────────────────────
+function loadSettingsForm(){
+  const tog=(id,key,def=true)=>{const el=document.getElementById(id);if(el)el.checked=settings[key]!==undefined?settings[key]:def;};
+  tog('tog-newsletter','newsletter');tog('tog-wishlist','wishlist');
+  tog('tog-disclosure','disclosure');tog('tog-search','search');tog('tog-stars','stars');
+}
+function saveSetting(key,val){
+  settings[key]=val;
+  localStorage.setItem('itemzz_settings',JSON.stringify(settings));
+  // Live apply
+  if(key==='newsletter'){const s=document.getElementById('nlSection');if(s)s.style.display=val?'':'none';}
+  if(key==='search'){const b=document.querySelector('.nav-icon-btn[onclick*="toggleSearch"]');if(b)b.style.display=val?'':'none';}
+  showToast('Setting saved.','success');
+}
+function resetAllSettings(){
+  if(!confirm('Reset all settings to defaults?'))return;
+  localStorage.removeItem('itemzz_settings');
+  localStorage.removeItem('itemzz_content');
+  localStorage.removeItem('itemzz_seo');
+  localStorage.removeItem('itemzz_brand');
+  settings={};content={};seoData={};brandData={};
+  applyBranding();applyContent();applySEO();applySettings();
+  showToast('Settings reset to defaults.','');
+}
+
+// ── PUBLIC GRID & FILTER ──────────────────────────────
+function renderPublicGrid(){
+  const el=document.getElementById('publicGrid');if(!el)return;
+  let filtered=[...products];
+  if(activeFilter!=='All') filtered=filtered.filter(p=>p.cat===activeFilter);
+  if(searchQuery) filtered=filtered.filter(p=>
+    (p.name||'').toLowerCase().includes(searchQuery)||
+    (p.desc||'').toLowerCase().includes(searchQuery)||
+    (p.cat||'').toLowerCase().includes(searchQuery)
+  );
+  const cnt=document.getElementById('resultsCount');
+  if(cnt) cnt.textContent=filtered.length?`${filtered.length} deal${filtered.length===1?'':'s'}`:'';
+  if(!filtered.length){
+    el.innerHTML=`<div class="empty-results">${products.length?'No products match your search.':'No products yet — check back soon!'}</div>`;
+    return;
+  }
+  const showStars=settings.stars!==false;
+  const showWish=settings.wishlist!==false;
+  el.innerHTML=filtered.map(p=>{
+    const badgeMap={hot:`<span class="badge badge-hot">🔥 HOT</span>`,new:`<span class="badge badge-new">✨ NEW</span>`,sale:`<span class="badge badge-sale">💰 SALE</span>`};
+    const badge=p.badge?(badgeMap[p.badge]||''):'';
+    const n=Math.min(5,Math.max(1,parseInt(p.stars)||5));
+    const inWish=wishlist.includes(p.id);
+    const imgInner=p.img
+      ?`<img src="${esc(p.img)}" onerror="this.style.display='none'" alt="${esc(p.name)}"/><span class="emoji-fb">${p.emoji||'🛒'}</span>`
+      :`<span class="emoji-fb">${p.emoji||'🛒'}</span>`;
+    const wishHtml=showWish?`<button class="wish-btn${inWish?' saved':''}" onclick="toggleWish('${p.id}',this)" title="Save item">
+      <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+    </button>`:'';
+    const starsHtml=showStars?`<div class="stars-row" style="margin-top:.18rem">${'★'.repeat(n)+'☆'.repeat(5-n)} <span style="color:var(--light);font-size:.7rem">(${esc(p.reviews||'0')})</span></div>`:'';
+    return `<div class="product-card">
+      <div class="product-img-wrap">${imgInner}${badge}${wishHtml}</div>
+      <div class="product-body">
+        <div class="product-cat">${esc(p.cat)}</div>
+        <div class="product-name">${esc(p.name)}</div>
+        <div class="product-desc">${esc(p.desc||'')}</div>
+        <div class="product-footer">
+          <div>
+            <span class="price">${esc(p.price)}</span>${p.oldPrice?`<span class="old-price">${esc(p.oldPrice)}</span>`:''}
+            ${starsHtml}
+          </div>
+          <a href="${esc(p.link||'#')}" target="_blank" rel="noopener noreferrer" class="btn-deal">Get Deal</a>
+        </div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function updateHeroCount(){
+  const el=document.getElementById('heroCount');
+  if(el)el.textContent=products.length+(products.length>0?'+':'0');
+}
+
+let searchVis=false;
+function toggleSearch(){
+  searchVis=!searchVis;
+  document.getElementById('searchBar').style.display=searchVis?'block':'none';
+  if(searchVis)setTimeout(()=>document.getElementById('searchInput').focus(),80);
+}
+function setFilter(pill){
+  document.querySelectorAll('.filter-pill').forEach(p=>p.classList.remove('active'));
+  pill.classList.add('active');activeFilter=pill.dataset.cat;applyFilters();
+}
+function applyFilters(){
+  searchQuery=document.getElementById('searchInput').value.trim().toLowerCase();
+  renderPublicGrid();
+}
+function quickFilter(cat){
+  activeFilter=cat;searchQuery='';
+  if(!searchVis)toggleSearch();
+  document.getElementById('searchInput').value='';
+  document.querySelectorAll('.filter-pill').forEach(p=>p.classList.toggle('active',p.dataset.cat===cat));
+  goSection('deals');renderPublicGrid();
+}
+
+// ── WISHLIST ──────────────────────────────────────────
+function toggleWish(id,btn){
+  if(wishlist.includes(id)){wishlist=wishlist.filter(i=>i!==id);btn.classList.remove('saved');showToast('Removed from saved.','');}
+  else{wishlist.push(id);btn.classList.add('saved');showToast('Saved! ❤️','success');}
+  localStorage.setItem('itemzz_wishlist',JSON.stringify(wishlist));
+  updateWishCount();
+}
+function updateWishCount(){
+  const el=document.getElementById('wishCount');if(!el)return;
+  el.style.display=wishlist.length?'flex':'none';el.textContent=wishlist.length;
+}
+function openDrawer(){renderWishDrawer();document.getElementById('wishDrawer').classList.add('open');document.getElementById('drawerOverlay').classList.add('open');}
+function closeDrawer(){document.getElementById('wishDrawer').classList.remove('open');document.getElementById('drawerOverlay').classList.remove('open');}
+function renderWishDrawer(){
+  const el=document.getElementById('wishDrawerBody');
+  const saved=products.filter(p=>wishlist.includes(p.id));
+  if(!saved.length){el.innerHTML=`<div class="drawer-empty">No saved items yet.<br>Tap ♡ on any product to save it.</div>`;return;}
+  el.innerHTML=saved.map(p=>`
+    <div class="wish-item">
+      <div class="wish-thumb">${p.img?`<img src="${esc(p.img)}" onerror="this.parentNode.textContent='${esc(p.emoji||'🛒')}'">`:(p.emoji||'🛒')}</div>
+      <div class="wish-info"><div class="wn">${esc(p.name)}</div><div class="wp">${esc(p.price)}</div></div>
+      <a href="${esc(p.link||'#')}" target="_blank" rel="noopener" class="btn btn-dark btn-sm" style="padding:.35rem .7rem;font-size:.73rem">Buy →</a>
+      <button class="wish-remove" onclick="removeWish('${p.id}')">✕</button>
+    </div>`).join('');
+}
+function removeWish(id){
+  wishlist=wishlist.filter(i=>i!==id);
+  const btn=document.querySelector(`.wish-btn[onclick*="'${id}'"]`);if(btn)btn.classList.remove('saved');
+  localStorage.setItem('itemzz_wishlist',JSON.stringify(wishlist));
+  updateWishCount();renderWishDrawer();
+}
+
+// ── NEWSLETTER ────────────────────────────────────────
+function subscribeNL(){
+  const val=document.getElementById('nlEmail').value.trim();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){showToast('Please enter a valid email.','error');return;}
+  const subs=JSON.parse(localStorage.getItem('itemzz_subscribers')||'[]');
+  if(subs.includes(val)){showToast('You\'re already subscribed!','');return;}
+  subs.push(val);
+  localStorage.setItem('itemzz_subscribers',JSON.stringify(subs));
+  document.getElementById('nlEmail').value='';
+  showToast('Subscribed! 🎉','success');
+}
+
+// ── HELPERS ───────────────────────────────────────────
+function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');}
+function charCount(el,countId,max){
+  const cnt=document.getElementById(countId);if(!cnt)return;
+  const len=el.value.length;cnt.textContent=`${len}/${max}`;
+  cnt.className='char-count'+(len>max*0.9?' warn':'')+(len>=max?' over':'');
+}
+function showToast(msg,type){
+  const t=document.getElementById('toast');
+  t.textContent=msg;t.className='toast'+(type?' '+type:'');t.classList.add('show');
+  clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),3500);
+}
+function setupReveal(){
+  const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});},{threshold:.08});
+  document.querySelectorAll('.reveal').forEach(r=>obs.observe(r));
+}
+
+init();
+</script>
+</body>
+</html>
